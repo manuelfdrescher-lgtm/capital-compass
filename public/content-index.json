@@ -293,6 +293,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-11-28-morning/",
       "headline": "SAP bestätigt Cybervorfall in der Entwicklungsumgebung, Aktie schließt dennoch 0,8 Prozent höher bei 195,64 Euro"
+    },
+    {
+      "number": 43,
+      "date": "2026-11-29",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-11-29-morning/",
+      "headline": "SAP kauft 2026 für rund 2,1 Milliarden Euro Daten- und KI-Firmen zu: Wie 15 Jahre Übernahmen den Konzern geformt haben"
     }
   ],
   "recentStockPicks": [
@@ -925,7 +932,22 @@
       "slug": "2026-11-28-morning",
       "name": "SHOEI Co., Ltd. (7839 (Tokyo Stock Exchange, Prime))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-11-29-morning",
+      "name": "Renishaw plc (RSW (London Stock Exchange))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-11-29-morning",
+      "name": "Dorman Products, Inc. (DORM (Nasdaq))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-11-29-morning",
+      "name": "Kardex Holding AG (KARN (SIX Swiss Exchange))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-11-28T04:55:27.635Z"
+  "lastUpdated": "2026-11-29T13:11:28.077Z"
 }

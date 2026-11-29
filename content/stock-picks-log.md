@@ -134,3 +134,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-11-28-morning | Sectra AB (SECT B (Nasdaq Stockholm)) | — _(rund 6,5 Mrd. €; Sectra verkauft zunehmend Abonnements statt Lizenzen: Kliniken mieten das Bildsystem als Dienst aus der Cloud, Sectra betreibt Rechenzentrum)_
 - 2026-11-28-morning | Badger Meter, Inc. (BMI (NYSE)) | — _(rund 4,4 Mrd. €; Badger Meter verdient am Zählertausch, der in Wellen über Jahrzehnte läuft, und zunehmend an wiederkehrenden Softwareerlösen)_
 - 2026-11-28-morning | SHOEI Co., Ltd. (7839 (Tokyo Stock Exchange, Prime)) | — _(rund 0,7 Mrd. €; SHOEI ist ein Lehrstück für Preissetzungsmacht in einem kleinen Markt)_
+- 2026-11-29-morning | Renishaw plc (RSW (London Stock Exchange)) | — _(rund 4,0 Mrd. €; Geschäftsmodell: Renishaw verkauft Präzisionskomponenten an Maschinenbauer (OEM, Erstausrüster) und Messsysteme an Fabriken)_
+- 2026-11-29-morning | Dorman Products, Inc. (DORM (Nasdaq)) | — _(rund 3,7 Mrd. €; Geschäftsmodell: Dorman ist ein Ingenieurs- und Markenhaus mit wenig eigener Fertigung)_
+- 2026-11-29-morning | Kardex Holding AG (KARN (SIX Swiss Exchange)) | — _(rund 1,9 Mrd. €; Geschäftsmodell: Kardex verdient doppelt, beim Verkauf der Anlage und danach mit Wartung, Ersatzteilen und Software über eine Lebensdauer vo)_
