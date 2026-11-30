@@ -1,0 +1,59 @@
+# Vorschläge der Redaktionskonferenz
+
+Hier sammelt die wöchentliche Redaktionskonferenz Änderungen an Skripten und am Seitenaufbau. Kein Vorschlag wird umgesetzt, bevor Manuel ihn freigegeben hat.
+
+## KW48-2026: Presse-Status in Laufstand und Abschluss sichtbar machen
+
+Begründung: Für den 23. bis 29.11. gibt es keine einzige Datei `qa/presse-<DATUM>.md`, trotzdem steht in `qa/laufstand.md` an allen sieben Tagen nur LIVE_OK. Ob Handelsblatt, WirtschaftsWoche und FT gelesen wurden, ist damit für keinen Tag belegt. Der Schritt `fertig` soll vor dem Eintrag in `qa/laufstand.md` das Ergebnis von `presse-pruefen` ermitteln und als Feld anhängen, etwa „Presse 6/6, Volltexte 3“ oder „PRESSE_FEHLT“. Fehlt der Bericht ganz oder meldet er weniger als sechs gelesene Seiten, erscheint zusätzlich eine deutliche Zeile PRESSE_BEFUND in der Ausgabe von `fertig`. Manuel entscheidet, ob ein fehlender Bericht die Veröffentlichung anhalten soll oder nur gemeldet wird.
+
+Betroffene Datei: `scripts/automatik.sh` (Schritt `fertig`, Eintrag in `qa/laufstand.md`)
+
+Status: wartet auf Manuels OK
+
+## KW48-2026: Sperrwörter, Prüfsprache und Stilhinweise maschinell prüfen
+
+Begründung: Maschinell geprüft werden heute nur persönliche Bezüge und du-Formen (`PERSOENLICH` in `editorialChecks`). Am 27. und 28.11. gingen interne Prüfvermerke wie „Tier-2-Quelle“, „Tier-2-Bestätigung fehlt“, „zweite Quelle fehlt“, „nicht doppelt geprüft“ und „Schwelle von 3 Prozent Tagesbewegung“ live, in Leitartikel, Kachelnotizen und Black-Friday-Artikel. Vorschlag: ein zweiter blockierender Ausdruck über articles samt `image.caption` und `alt`, Kachelnotizen, glossar und lernecke für die festen Sperrwörter („sondern“, „nicht nur“, Gedankenstriche) und die Prüfsprache. Dazu eine nicht blockierende Hinweisliste in `scripts/validate.mjs`: Überschrift über 90 Zeichen, mehr als ein „Interpretation:“ je Artikel, Bildunterschrift mit „Symbolbild:“ oder mehr als einem Satz, gemischte Schreibweisen (Dax und DAX, Opec+ und OPEC+, „Mrd.“ im Fließtext). Belege KW48: 59 von 129 Überschriften über 100 Zeichen, 101-mal „Interpretation:“ vom 25. bis 29.11., 33 Unterschriften mit „Symbolbild:“ am 28. und 29.11.
+
+Betroffene Dateien: `src/lib/edition-schema.mjs` (`editorialChecks`), `scripts/validate.mjs`
+
+Status: wartet auf Manuels OK
+
+## KW48-2026: Marktkacheln mit der Vortagsausgabe abgleichen
+
+Begründung: Am 28.11. zeigte die Bund-Kachel „3,26 %“ mit „gestiegen“, obwohl sie am Vortag ebenfalls 3,26 % zeigte, und der Bund-Future stand nach „123,01, -0,11 %“ am Vortag nun bei „-0,11 % auf 123,06“. Vorschlag: Der Schritt `qa` vergleicht jede Kachel mit derselben Kachel der Vortagsausgabe in `content/editions/` und meldet einen Befund bei gleichem Wert mit Richtung up oder down und bei einem delta, dessen Vorzeichen der Wertänderung widerspricht. Die Meldung ist ein Hinweis und blockiert nicht.
+
+Betroffene Datei: `scripts/automatik.sh` (Schritt `qa`)
+
+Status: wartet auf Manuels OK
+
+## KW48-2026: Bilddateien je Datum eindeutig machen und Motivwiederholungen melden
+
+Begründung: Der Schritt `bilder` schreibt nach `public/images/<datei>.jpg` ohne Datum, und die Prüfung auf eindeutige Bilder schaut nur in die laufende Ausgabe. Am 25. und 26.11. hieß die Datei beide Male „bundestag-plenarsaal-haushaltsdebatte“, das Bild vom 26.11. hat das vom 25.11. überschrieben, und die Ausgabe vom 25.11. zeigt seitdem ein fremdes Foto. Das verletzt die feste Regel „eigenes KI-Foto je Artikel“. Vorschlag: Der Schritt bricht mit BILD_DATEI_BELEGT ab, wenn `public/images/<datei>.jpg` schon aus einer früheren Ausgabe stammt, oder setzt das Datum selbst vor den Namen. Zusätzlich gleicht er die Wörter der Dateinamen mit den `qa/bilder-<DATUM>.json` der drei Vortage ab und meldet MOTIV_WIEDERHOLT <nr> bei zwei gleichen Motivwörtern (etwa tanker, meerenge, kapitol, plenarsaal, gipfelsaal, containerhafen, oelplattform, wafer). Für die Reparatur der Ausgabe vom 25.11. liegt das Original noch als `~/Downloads/cc-art-1125-11.png`.
+
+Betroffene Datei: `scripts/automatik.sh` (Schritt `bilder`)
+
+Status: wartet auf Manuels OK
+
+## KW48-2026: Kontaktbogen nach der endgültigen Zuordnung neu bauen
+
+Begründung: Der Bogen vom 23.11. zeigt 15 von 18 Bildern, der vom 27.11. 16 von 17, weil `bilder-liste` den Bogen vor dem letzten Bild baut und `bilder` ihn danach nicht erneuert. Vier Bilder wurden so nie gesichtet. Vorschlag: Am Ende von `bilder` entsteht `qa/kontaktbogen-<MMTT>.jpg` aus den Einträgen der `qa/bilder-<DATUM>.json` neu, jede Kachel mit Nummer und Artikel-id. Weicht die Zahl der Kacheln von der Zahl der Einträge ab, meldet der Schritt KONTAKTBOGEN_UNVOLLSTAENDIG. Darunter folgt eine Reihe mit den Bildern der zwei Vortage, damit Wiederholungen sofort auffallen.
+
+Betroffene Datei: `scripts/automatik.sh` (Schritte `bilder-liste` und `bilder`)
+
+Status: wartet auf Manuels OK
+
+## KW48-2026: Tokenbericht meldet Ausfälle, Verspätungen und belegt die Presse-Lektüre
+
+Begründung: Im Bericht sehen der Ausfall vom 23.11. (20 Züge, 0 Bilder) und der Start um 13:55 am 29.11. wie normale Zeilen aus, die Handsitzung vom 23.11. fehlt ganz. Ab Fassung 2 liegt die Chrome-Arbeit in den Hilfsagenten, deren Werkzeuge der Bericht heute nicht einzeln zeigt. Vorschlag in drei Teilen. Erstens bekommt jeder Lauf das Kennzeichen VERSPAETET bei Start ab 07:00 und AUSGEFALLEN, wenn `qa/laufstand.md` für das Datum keine LIVE_OK-Zeile hat oder der Lauf weniger als 40 Züge zählt. Zweitens erscheinen die Werkzeuge der Hilfsagenten getrennt, mit eigenem Start- und Maximalkontext. Drittens zählt eine Zeile PRESSE_GEOEFFNET x von 6 und VOLLTEXTE y die tatsächlich aufgerufenen Presseadressen und `get_page_text`-Aufrufe auf handelsblatt.com, wiwo.de und ft.com aus den Protokollen, auch innerhalb von `browser_batch`. So lässt sich die tägliche Lektüre aus den echten Protokollen belegen, unabhängig vom selbst geschriebenen Bericht. Das Skript bleibt rein lesend.
+
+Betroffene Datei: `scripts/tokenbericht.py`
+
+Status: wartet auf Manuels OK
+
+## KW48-2026: Schritt status protokolliert Spätstart und Weckursache
+
+Begründung: Der Lauf am 29.11. startete um 13:55, obwohl das Wachfenster aus `scripts/morgens-wach-einrichten.sh` den Mac morgens wach halten soll. Die Ursache steht in keiner Datei. Vorschlag: `status` gibt die Uhrzeit aus und meldet ab 07:00 „VERSPAETET hh:mm“ samt `pmset -g sched`, `pmset -g batt` und den Wake-, DarkWake- und Sleep-Zeilen des Morgens aus `pmset -g log`. Der Lauf übernimmt diese Zeilen in seine Zusammenfassung. Der Schritt bleibt rein lesend und braucht kein sudo.
+
+Betroffene Datei: `scripts/automatik.sh` (Schritt `status`)
+
+Status: wartet auf Manuels OK

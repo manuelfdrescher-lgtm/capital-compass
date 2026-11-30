@@ -35,7 +35,28 @@ case "$schritt" in
 
   chrome|chrome-wecken)
     # Chrome ohne offenes Fenster meldet die Erweiterung als "nicht verbunden"; ein Fenster im Hintergrund öffnen behebt das.
-    open -g -a "Google Chrome" about:blank && sleep 8 && echo "CHROME_FENSTER_OFFEN"
+    # Nur ein Fenster öffnen, wenn keines da ist; sonst sammeln sich leere Tabs an (Hinweis Manuel 29.11.)
+    fenster=$(osascript -e 'tell application "Google Chrome" to count windows' 2>/dev/null || echo 0)
+    if [ "${fenster:-0}" -gt 0 ]; then echo "CHROME_FENSTER_DA"; else open -g -a "Google Chrome" about:blank && sleep 8 && echo "CHROME_FENSTER_OFFEN"; fi
+    ;;
+
+  tabs-aufraeumen)
+    # Schließt am Ende jedes Laufs alle Tabs, die Läufe öffnen: leere Tabs, ChatGPT, Cowork-Seite, Presse-Seiten
+    osascript <<'OSA'
+tell application "Google Chrome"
+  set n to 0
+  repeat with w in (every window)
+    repeat with i from (count of tabs of w) to 1 by -1
+      set u to URL of tab i of w
+      if u is "about:blank" or u starts with "chrome://newtab" or u starts with "https://chatgpt.com" or u starts with "https://claude.ai/scheduled-task" or u starts with "https://claude.ai/code/session" or u starts with "https://www.handelsblatt.com" or u starts with "https://www.wiwo.de" or u starts with "https://www.ft.com" then
+        close tab i of w
+        set n to n + 1
+      end if
+    end repeat
+  end repeat
+  return "TABS_GESCHLOSSEN: " & n
+end tell
+OSA
     ;;
 
   holen)
@@ -75,7 +96,7 @@ if bilder:
         x, y = (i % spalten) * (w + 8), (i // spalten) * (h + 8)
         bogen.paste(im, (x, y))
         ImageDraw.Draw(bogen).rectangle([x, y, x + 34, y + 22], fill="black")
-        ImageDraw.Draw(bogen).text((x + 6, y + 5), f"{i + 1:02d}", fill="white")
+        ImageDraw.Draw(bogen).text((x + 6, y + 5), os.path.basename(b)[-6:-4], fill="white")
     os.makedirs("qa", exist_ok=True)
     ziel = f"qa/kontaktbogen-{mmtt}.jpg"; bogen.save(ziel, quality=85)
     print("KONTAKTBOGEN:", os.path.abspath(ziel))
@@ -223,7 +244,101 @@ print("LIVE_OK" if ok else "LIVE_FEHLER")
 PY
     ;;
 
+  bilder-warten)
+    # Wartet ohne Zwischenschritte, bis alle Bilder des Tages in ~/Downloads liegen (höchstens gut 9 Minuten je Aufruf)
+    soll="${1:-}"; [[ "$soll" =~ ^[0-9]+$ ]] || { echo "FEHLER: Anzahl angeben, z. B. bilder-warten 18"; exit 1; }
+    vorher=$(ls ~/Downloads/cc-art-"$MMTT"-[0-9][0-9].png 2>/dev/null | wc -l | tr -d ' ')
+    for i in $(seq 1 55); do
+      n=$(ls ~/Downloads/cc-art-"$MMTT"-[0-9][0-9].png 2>/dev/null | wc -l | tr -d ' ')
+      [ "$n" -ge "$soll" ] && break
+      sleep 10
+    done
+    n=$(ls ~/Downloads/cc-art-"$MMTT"-[0-9][0-9].png 2>/dev/null | wc -l | tr -d ' ')
+    da=$(ls ~/Downloads/cc-art-"$MMTT"-[0-9][0-9].png 2>/dev/null | sed -E 's/.*-([0-9]{2})\.png/\1/' | tr '\n' ' ')
+    echo "Bilder: $n von $soll (vorher $vorher) | vorhanden: $da"
+    [ "$n" -ge "$soll" ] && echo "BILDER_VOLLSTAENDIG" || echo "BILDER_UNVOLLSTAENDIG"
+    ;;
+
+  nahaufnahme)
+    # Große Ansichten ausgewählter Bilder für die Anatomie-Prüfung, bis zu 6 je Bogen
+    [ $# -ge 1 ] || { echo "FEHLER: Bildnummern angeben, z. B. nahaufnahme 02 05 07"; exit 1; }
+    python3 -I - "$MMTT" "$@" <<'PY'
+import os, sys
+from PIL import Image, ImageDraw
+mmtt = sys.argv[1]
+nums = [a for a in sys.argv[2:] if a.isdigit()]
+nums = [f"{int(a):02d}" for a in nums]
+os.makedirs("qa", exist_ok=True)
+for b in range(0, len(nums), 6):
+    teil = nums[b:b + 6]; w = 760
+    ims = []
+    for n in teil:
+        f = os.path.expanduser(f"~/Downloads/cc-art-{mmtt}-{n}.png")
+        if not os.path.exists(f): print("FEHLT:", n); continue
+        im = Image.open(f).convert("RGB"); im = im.resize((w, int(w * im.height / im.width))); ims.append((n, im))
+    if not ims: continue
+    h = max(im.height for _, im in ims); spalten = 2; zeilen = (len(ims) + 1) // 2
+    bogen = Image.new("RGB", (spalten * (w + 8), zeilen * (h + 8)), "white")
+    for i, (n, im) in enumerate(ims):
+        x, y = (i % 2) * (w + 8), (i // 2) * (h + 8); bogen.paste(im, (x, y))
+        ImageDraw.Draw(bogen).rectangle([x, y, x + 40, y + 26], fill="black"); ImageDraw.Draw(bogen).text((x + 8, y + 7), n, fill="white")
+    ziel = f"qa/nahaufnahme-{mmtt}" + ("" if b == 0 else f"-{b // 6 + 1}") + ".jpg"
+    bogen.save(ziel, quality=80); print("NAHAUFNAHME:", os.path.abspath(ziel), "|", " ".join(n for n, _ in ims))
+PY
+    ;;
+
+  presse-pruefen)
+    # Prüft den Bericht des Presse-Redakteurs: alle sechs Seiten gelesen, mindestens ein Volltext, Quellen eingetragen
+    python3 -I - "qa/presse-$DATUM.md" "$EIN" <<'PY'
+import json, os, sys, re
+bericht, ein = sys.argv[1:3]
+if not os.path.exists(bericht): print("PRESSE_FEHLT: kein Bericht", bericht); sys.exit(0)
+t = open(bericht).read()
+seiten = ["https://www.handelsblatt.com/ |", "https://www.handelsblatt.com/themen/sap |", "https://www.wiwo.de/ |", "https://www.wiwo.de/themen/sap |", "https://www.ft.com/ |", "https://www.ft.com/stream/166623cd-685e-4fc3-946d-9e67c9a4041d |"]
+gelesen = [s for s in seiten if re.search(re.escape(s) + r"\s*gelesen", t)]
+voll = len(re.findall(r"^- .+\|\s*https?://", t.split("## Ganz gelesen")[-1].split("## Änderungen")[0], re.M)) if "## Ganz gelesen" in t else 0
+e = json.load(open(ein))
+quellen = sum(1 for a in e["articles"] for q in a.get("sources", []) if re.match(r"(Handelsblatt|WirtschaftsWoche|WiWo|Financial Times|FT)\b", q.get("title", "")))
+print(f"Seiten gelesen: {len(gelesen)} von 6 | Volltexte: {voll} | Presse-Quellen in der Ausgabe: {quellen}")
+for s in seiten:
+    if s not in gelesen: print("  NICHT GELESEN:", s.rstrip(" |"))
+print("PRESSE_OK" if len(gelesen) == 6 and voll >= 1 else "PRESSE_LUECKE")
+PY
+    ;;
+
+  fertig)
+    # qa, veröffentlichen und live in einem Schritt; bricht beim ersten Befund ab
+    msg="${1:-Ausgabe $DATUM-morning mit eigenem Bild je Artikel}"; [[ "$msg" == DATUM=* ]] && msg="Ausgabe $DATUM-morning mit eigenem Bild je Artikel"
+    rm -rf dist
+    q="$(bash "$REPO/scripts/automatik.sh" qa DATUM="$DATUM" 2>&1)"; echo "$q" | tail -4
+    echo "$q" | grep -q "Keine automatischen Befunde" || { echo "FERTIG_ABGEBROCHEN: qa meldet Befunde"; exit 1; }
+    echo "$q" | grep -q "VORSPANN_DATUM: ok" || { echo "FERTIG_ABGEBROCHEN: Vorspann-Datum falsch"; exit 1; }
+    bash "$REPO/scripts/automatik.sh" veroeffentlichen "$msg" DATUM="$DATUM" | tail -2 | grep -q "VEROEFFENTLICHT" || { echo "FERTIG_ABGEBROCHEN: Veröffentlichen fehlgeschlagen"; exit 1; }
+    echo "VEROEFFENTLICHT"
+    l="$(bash "$REPO/scripts/automatik.sh" live DATUM="$DATUM" 2>&1)"; echo "$l"
+    if echo "$l" | grep -q "LIVE_OK"; then
+      nr=$(python3 -c "import json,sys;e=json.load(open(sys.argv[1]));print(e['edition']['number'], len(e['articles']))" "$AUSGABE")
+      echo "$DATUM | Nr. ${nr% *} | ${nr#* } Artikel | LIVE_OK $(date +%H:%M)" >> qa/laufstand.md
+    fi
+    ;;
+
+  tokenbericht)
+    python3 -I scripts/tokenbericht.py "${1:-7}"
+    ;;
+
+  konferenz-daten)
+    # Argumente für die wöchentliche Redaktionskonferenz (Workflow scripts/redaktionskonferenz.workflow.js)
+    python3 -I - "$DATUM" <<'PY'
+import datetime, json, os, sys
+bis = datetime.date.fromisoformat(sys.argv[1]); von = bis - datetime.timedelta(days=6)
+tage = [(von + datetime.timedelta(days=i)).isoformat() for i in range(7)]
+daten = [d for d in tage if os.path.exists(f"content/editions/{d}-morning.json")]
+j, w, _ = bis.isocalendar()
+print("KONFERENZ_ARGS:", json.dumps({"von": von.isoformat(), "bis": bis.isoformat(), "kw": f"KW{w:02d}-{j}", "daten": daten}))
+PY
+    ;;
+
   *)
-    echo "Schritte: status | chrome | holen | umlaute-bericht | umlaute-anwenden | bilder-liste | bild-weg <NN> | bilder | einspielen | qa | veroeffentlichen \"<Commit-Text>\" | live   (optional DATUM=JJJJ-MM-TT)"
+    echo "Schritte: status | chrome | tabs-aufraeumen | holen | presse-pruefen | umlaute-bericht | umlaute-anwenden | bilder-liste | bilder-warten <Anzahl> | nahaufnahme <NN> … | bild-weg <NN> | bilder | einspielen | qa | veroeffentlichen \"<Commit-Text>\" | live | fertig \"<Commit-Text>\" | tokenbericht [Tage] | konferenz-daten   (optional DATUM=JJJJ-MM-TT)"
     ;;
 esac

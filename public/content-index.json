@@ -300,6 +300,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-11-29-morning/",
       "headline": "SAP kauft 2026 für rund 2,1 Milliarden Euro Daten- und KI-Firmen zu: Wie 15 Jahre Übernahmen den Konzern geformt haben"
+    },
+    {
+      "number": 44,
+      "date": "2026-11-30",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-11-30-morning/",
+      "headline": "SAP-Bewertung: Die Aktie ist teurer als Salesforce, Workday und Oracle"
     }
   ],
   "recentStockPicks": [
@@ -947,7 +954,22 @@
       "slug": "2026-11-29-morning",
       "name": "Kardex Holding AG (KARN (SIX Swiss Exchange))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-11-30-morning",
+      "name": "Micronics Japan Co., Ltd. (6871 (Tokyo Stock Exchange, Prime))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-11-30-morning",
+      "name": "Camurus AB (CAMX (Nasdaq Stockholm))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-11-30-morning",
+      "name": "Simpson Manufacturing Co., Inc. (SSD (New York Stock Exchange))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-11-29T13:11:28.077Z"
+  "lastUpdated": "2026-11-30T05:23:38.913Z"
 }

@@ -2223,5 +2223,76 @@
     "file": null,
     "name": "Kardex Holding AG",
     "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "costco": {
+    "file": "costco.svg",
+    "name": "Costco",
+    "source": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_logo_2010-10-26.svg",
+    "license": "Public domain",
+    "artist": "Costco Wholesale",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "world-liberty-financial": {
+    "file": null,
+    "name": "World Liberty Financial (WLFI-Token)",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "best-buy": {
+    "file": "best-buy.svg",
+    "name": "Best Buy",
+    "source": "https://commons.wikimedia.org/wiki/File:Best_Buy_logo_2018.svg",
+    "license": "Public domain",
+    "artist": "Best Buy",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "affirm": {
+    "file": "affirm.svg",
+    "name": "Affirm",
+    "source": "https://commons.wikimedia.org/wiki/File:Affirm_logo.svg",
+    "license": "Public domain",
+    "artist": "Vanixcode, Inc.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "spacex": {
+    "file": "spacex.svg",
+    "name": "SpaceX",
+    "source": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+    "license": "Public domain",
+    "artist": "SpaceX",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "servicenow": {
+    "file": "servicenow.svg",
+    "name": "ServiceNow",
+    "source": "https://commons.wikimedia.org/wiki/File:ServiceNow_logo.svg",
+    "license": "Public domain",
+    "artist": "™/®ServiceNow",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "mtu-aero-engines": {
+    "file": "mtu-aero-engines.svg",
+    "name": "MTU Aero Engines",
+    "source": "https://commons.wikimedia.org/wiki/File:MTU_Aero_Engines_Logo.svg",
+    "license": "Public domain",
+    "artist": "™/®MTU Aero Engines AG",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "micronics-japan": {
+    "file": null,
+    "name": "Micronics Japan Co., Ltd.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "camurus": {
+    "file": "camurus.svg",
+    "name": "Camurus AB",
+    "source": "https://commons.wikimedia.org/wiki/File:Camurus_Logo.svg",
+    "license": "Public domain",
+    "artist": "Camurus",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "simpson-manufacturing": {
+    "file": null,
+    "name": "Simpson Manufacturing Co., Inc.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
   }
 }
