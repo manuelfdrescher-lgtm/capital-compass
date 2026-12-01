@@ -2294,5 +2294,165 @@
     "file": null,
     "name": "Simpson Manufacturing Co., Inc.",
     "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "western-digital": {
+    "file": "western-digital.svg",
+    "name": "Western Digital",
+    "source": "https://commons.wikimedia.org/wiki/File:WD_Logo.svg",
+    "license": "Public domain",
+    "artist": "Western Digital Corporation",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "palo-alto-networks": {
+    "file": "palo-alto-networks.svg",
+    "name": "Palo Alto Networks",
+    "source": "https://commons.wikimedia.org/wiki/File:PaloAltoNetworks_2020_Logo.svg",
+    "license": "Public domain",
+    "artist": "™/®Palo Alto Networks, Inc.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "adobe": {
+    "file": "adobe.png",
+    "name": "Adobe",
+    "source": "https://commons.wikimedia.org/wiki/File:Adobe_Logo_1982.gif",
+    "license": "Public domain",
+    "artist": "Adobe Systems",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "lululemon": {
+    "file": null,
+    "name": "Lululemon",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "fidelity": {
+    "file": null,
+    "name": "Fidelity Wise Origin Bitcoin Fund",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "lpkf": {
+    "file": "lpkf.png",
+    "name": "LPKF Laser & Electronics",
+    "source": "https://commons.wikimedia.org/wiki/File:LPKF_Logo_RGB_Online_PB.jpg",
+    "license": "CC0",
+    "artist": "Kian Kazemzadeh",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "puma": {
+    "file": "puma.svg",
+    "name": "Puma",
+    "source": "https://commons.wikimedia.org/wiki/File:Puma-logo-(text).svg",
+    "license": "Public domain",
+    "artist": "CarlosEduardoPA",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "korea-investment-holdings": {
+    "file": null,
+    "name": "Korea Investment Holdings",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "akeso": {
+    "file": "akeso.svg",
+    "name": "Akeso",
+    "source": "https://commons.wikimedia.org/wiki/File:Akeso.svg",
+    "license": "Public domain",
+    "artist": "Akeso",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "meituan": {
+    "file": "meituan.png",
+    "name": "Meituan",
+    "source": "https://commons.wikimedia.org/wiki/File:Meituan_English_Logo.png",
+    "license": "Public domain",
+    "artist": "Meituan",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "macys": {
+    "file": "macys.png",
+    "name": "Macy's",
+    "source": "https://commons.wikimedia.org/wiki/File:Macy%27s_Logo_2019.png",
+    "license": "Public domain",
+    "artist": "Macys, Inc.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "stellantis": {
+    "file": "stellantis.svg",
+    "name": "Stellantis",
+    "source": "https://commons.wikimedia.org/wiki/File:Stellantis.svg",
+    "license": "Public domain",
+    "artist": "Original: Unknown Vector:  Sushant savla",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "renault": {
+    "file": "renault.svg",
+    "name": "Renault",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Renault_Group_logo.svg",
+    "license": "Public domain",
+    "artist": "Renault S.A.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "indra": {
+    "file": null,
+    "name": "Indra",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "repsol": {
+    "file": "repsol.svg",
+    "name": "Repsol",
+    "source": "https://commons.wikimedia.org/wiki/File:Repsol_2025.svg",
+    "license": "Public domain",
+    "artist": "Repsol",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "bankinter": {
+    "file": "bankinter.svg",
+    "name": "Bankinter",
+    "source": "https://commons.wikimedia.org/wiki/File:Bankinter.svg",
+    "license": "Public domain",
+    "artist": "Bankinter",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "clariant": {
+    "file": "clariant.png",
+    "name": "Clariant",
+    "source": "https://commons.wikimedia.org/wiki/File:Clariant_logo.jpeg",
+    "license": "Public domain",
+    "artist": "Clariant AG",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "ashland": {
+    "file": null,
+    "name": "Ashland",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "rubrik": {
+    "file": "rubrik.svg",
+    "name": "Rubrik",
+    "source": "https://commons.wikimedia.org/wiki/File:Rubrik_Logo.svg",
+    "license": "Public domain",
+    "artist": "Rubrik",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "summit-therapeutics": {
+    "file": null,
+    "name": "Summit Therapeutics",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "argan-inc": {
+    "file": null,
+    "name": "Argan Inc.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "genus-plc": {
+    "file": null,
+    "name": "Genus plc",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "hesai": {
+    "file": "hesai.svg",
+    "name": "Hesai Group",
+    "source": "https://commons.wikimedia.org/wiki/File:Hesai_Technology.svg",
+    "license": "Public domain",
+    "artist": "Hesai Technology",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
   }
 }

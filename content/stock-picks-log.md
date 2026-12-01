@@ -140,3 +140,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-11-30-morning | Micronics Japan Co., Ltd. (6871 (Tokyo Stock Exchange, Prime)) | — _(rund 2,1 Mrd. €; Jüngste Zahlen (Tier 1, Mitteilung vom 12.11.2026, zusammengefasst von Media-IR): In den ersten neun Monaten 2026 stieg der Umsatz um 62,6 P)_
 - 2026-11-30-morning | Camurus AB (CAMX (Nasdaq Stockholm)) | — _(rund 4,2 Mrd. €; Jüngste Zahlen (Tier 1, Quartalsbericht vom 05.11.2026): Im dritten Quartal stieg der Gesamtumsatz um 28 Prozent auf 724 Mio)_
 - 2026-11-30-morning | Simpson Manufacturing Co., Inc. (SSD (New York Stock Exchange)) | — _(rund 7,5 Mrd. €; Jüngste Zahlen (Tier 1, Mitteilung vom 26.10.2026 und Quartalsbericht 10-Q): Im dritten Quartal stieg der Umsatz um 2,3 Prozent auf 638,1 Mi)_
+- 2026-12-01-morning | Argan Inc. (AGX (NYSE)) | — _(rund 3,8 Mrd. €; Argan ist ein Projektgeschäft mit ungewöhnlicher Bilanz)_
+- 2026-12-01-morning | Genus plc (GNS (London Stock Exchange)) | — _(rund 1,6 Mrd. €; Genus ist ein Lizenzgeschäft, das wie ein Agrarwert bewertet wird)_
+- 2026-12-01-morning | Hesai Group (HSAI (Nasdaq); zusätzlich 2525 (Hongkong)) | — _(rund 2,0 Mrd. €; Hesai verbindet Marktführerschaft in einer Wachstumsnische mit einer Bilanz, die einen großen Teil des Börsenwerts abdeckt)_
