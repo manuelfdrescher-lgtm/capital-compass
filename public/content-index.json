@@ -314,6 +314,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-01-morning/",
       "headline": "KI-Verordnung, Datenschutz, Kartellrecht: Welche Regeln SAPs KI-Strategie formen"
+    },
+    {
+      "number": 46,
+      "date": "2026-12-02",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-02-morning/",
+      "headline": "SAP-Finanzchef Asam: Wartungserlöse sollen bis 2030 sinken, KI-Verbrauch soll wachsen"
     }
   ],
   "recentStockPicks": [
@@ -991,7 +998,22 @@
       "slug": "2026-12-01-morning",
       "name": "Hesai Group (HSAI (Nasdaq); zusätzlich 2525 (Hongkong))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-02-morning",
+      "name": "Nemetschek SE (NEM (Xetra))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-02-morning",
+      "name": "TOWA Corporation (6315 (Tokio))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-02-morning",
+      "name": "Computer Age Management Services (CAMS) (CAMS (NSE, Mumbai))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-01T05:06:30.468Z"
+  "lastUpdated": "2026-12-02T05:13:43.899Z"
 }

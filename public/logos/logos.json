@@ -2454,5 +2454,94 @@
     "license": "Public domain",
     "artist": "Hesai Technology",
     "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "nemetschek": {
+    "file": "nemetschek.svg",
+    "name": "Nemetschek",
+    "source": "https://commons.wikimedia.org/wiki/File:Nemetschek_AG_Logo.svg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "bloomenergy": {
+    "file": "bloomenergy.svg",
+    "name": "Bloom Energy",
+    "source": "https://commons.wikimedia.org/wiki/File:Bloom_Energy_logo.svg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "jnj": {
+    "file": "jnj.svg",
+    "name": "Johnson & Johnson",
+    "source": "https://commons.wikimedia.org/wiki/File:JNJ_Logo_New.svg",
+    "license": "Public domain",
+    "artist": "Johnson &amp; Johnson Services, Inc.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "gerresheimer": {
+    "file": "gerresheimer.svg",
+    "name": "Gerresheimer",
+    "source": "https://commons.wikimedia.org/wiki/File:Gerresheimer_logo.svg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "basf": {
+    "file": "basf.svg",
+    "name": "BASF",
+    "source": "https://commons.wikimedia.org/wiki/File:BASF-Logo_bw.svg",
+    "license": "Public domain",
+    "artist": "The original uploader was Afrank99 at German Wikipedia.: we create logos",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "nio": {
+    "file": null,
+    "name": "Nio",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "vix": {
+    "file": null,
+    "name": "Cboe-Volatilitätsindex VIX",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "coinbase": {
+    "file": "coinbase.svg",
+    "name": "Coinbase",
+    "source": "https://commons.wikimedia.org/wiki/File:Coinbase.svg",
+    "license": "Public domain",
+    "artist": "Coinbase",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "credo": {
+    "file": null,
+    "name": "Credo Technology",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "mongodb": {
+    "file": "mongodb.svg",
+    "name": "MongoDB",
+    "source": "https://commons.wikimedia.org/wiki/File:MongoDB_Logo.svg",
+    "license": "Public domain",
+    "artist": "MongoDB, Inc.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "gitlab": {
+    "file": "gitlab.png",
+    "name": "GitLab",
+    "source": "https://commons.wikimedia.org/wiki/File:Gitlab_logo.png",
+    "license": "MIT",
+    "artist": "GitLab B.V., https://github.com/randx",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "towa": {
+    "file": null,
+    "name": "TOWA Corporation",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "cams": {
+    "file": null,
+    "name": "Computer Age Management Services (CAMS)",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
   }
 }

@@ -143,3 +143,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-12-01-morning | Argan Inc. (AGX (NYSE)) | — _(rund 3,8 Mrd. €; Argan ist ein Projektgeschäft mit ungewöhnlicher Bilanz)_
 - 2026-12-01-morning | Genus plc (GNS (London Stock Exchange)) | — _(rund 1,6 Mrd. €; Genus ist ein Lizenzgeschäft, das wie ein Agrarwert bewertet wird)_
 - 2026-12-01-morning | Hesai Group (HSAI (Nasdaq); zusätzlich 2525 (Hongkong)) | — _(rund 2,0 Mrd. €; Hesai verbindet Marktführerschaft in einer Wachstumsnische mit einer Bilanz, die einen großen Teil des Börsenwerts abdeckt)_
+- 2026-12-02-morning | Nemetschek SE (NEM (Xetra)) | — _(rund 6,2 Mrd. €; Nemetschek hat 2025 erstmals mehr als eine Milliarde Euro umgesetzt: 1,19 Milliarden Euro, ein Plus von 19,7 Prozent, bei einer EBITDA-Marge)_
+- 2026-12-02-morning | TOWA Corporation (6315 (Tokio)) | — _(rund 1,0 Mrd. €; TOWA profitiert von einem Engpass der KI-Lieferkette: Je mehr Speicherlagen in einem HBM-Stapel sitzen und je größer die Chipgehäuse werden,)_
+- 2026-12-02-morning | Computer Age Management Services (CAMS) (CAMS (NSE, Mumbai)) | — _(rund 1,8 Mrd. €; CAMS ist ein Infrastruktur-Geschäft mit Mautcharakter: Die Gebühren hängen überwiegend am betreuten Fondsvermögen und an der Zahl der Transa)_
