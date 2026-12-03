@@ -321,6 +321,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-02-morning/",
       "headline": "SAP-Finanzchef Asam: Wartungserlöse sollen bis 2030 sinken, KI-Verbrauch soll wachsen"
+    },
+    {
+      "number": 47,
+      "date": "2026-12-03",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-03-morning/",
+      "headline": "Salesforce-Ausblick stellt SAPs wichtigste Wachstumskennzahl auf die Probe"
     }
   ],
   "recentStockPicks": [
@@ -1013,7 +1020,22 @@
       "slug": "2026-12-02-morning",
       "name": "Computer Age Management Services (CAMS) (CAMS (NSE, Mumbai))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-03-morning",
+      "name": "Ambarella, Inc. (AMBA (Nasdaq))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-03-morning",
+      "name": "Alzchem Group AG (ACT (Xetra))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-03-morning",
+      "name": "JMDC Inc. (4483 (Tokio, Prime))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-02T05:13:43.899Z"
+  "lastUpdated": "2026-12-03T04:56:27.877Z"
 }

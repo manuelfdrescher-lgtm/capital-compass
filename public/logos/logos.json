@@ -2543,5 +2543,136 @@
     "file": null,
     "name": "Computer Age Management Services (CAMS)",
     "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "snowflake": {
+    "file": "snowflake.svg",
+    "name": "Snowflake",
+    "source": "https://commons.wikimedia.org/wiki/File:Tor_Snowflake_logo.svg",
+    "license": "CC BY 3.0 us",
+    "artist": "The Tor Project, Inc.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "moderna": {
+    "file": "moderna.svg",
+    "name": "Moderna",
+    "source": "https://commons.wikimedia.org/wiki/File:Moderna_logo.svg",
+    "license": "Public domain",
+    "artist": "Moderna",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "rocket-companies": {
+    "file": "rocket-companies.svg",
+    "name": "Rocket Companies",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Rocket_Companies%22_logo.svg",
+    "license": "Public domain",
+    "artist": "Rocket Companies",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "argenx": {
+    "file": "argenx.svg",
+    "name": "Argenx",
+    "source": "https://commons.wikimedia.org/wiki/File:Argenx.svg",
+    "license": "Public domain",
+    "artist": "Argenx SE",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "airbus": {
+    "file": "airbus.svg",
+    "name": "Airbus",
+    "source": "https://commons.wikimedia.org/wiki/File:Airbus_Logo_2017.svg",
+    "license": "Public domain",
+    "artist": "Airbus SEvector version by BegbertBiggs Own work based on: File:Airbus Group Logo 2014.svg",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "daimler-truck": {
+    "file": "daimler-truck.svg",
+    "name": "Daimler Truck",
+    "source": "https://commons.wikimedia.org/wiki/File:Daimler_Truck_Logo.svg",
+    "license": "Public domain",
+    "artist": "Daimler Truck Holding AG",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "munich-re": {
+    "file": null,
+    "name": "Münchener Rück",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "berkeley-group": {
+    "file": null,
+    "name": "Berkeley Group",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "tencent": {
+    "file": "tencent.svg",
+    "name": "Tencent",
+    "source": "https://commons.wikimedia.org/wiki/File:Tencent_logo_2017.svg",
+    "license": "Public domain",
+    "artist": "Tencent.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "euro": {
+    "file": "euro.svg",
+    "name": "Euro",
+    "source": "https://commons.wikimedia.org/wiki/File:Euro_symbol_gold.svg",
+    "license": "Public domain",
+    "artist": "Ssolbergj",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "rwe": {
+    "file": "rwe.svg",
+    "name": "RWE",
+    "source": "https://commons.wikimedia.org/wiki/File:RWE_Logo_2018.svg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author (RWE AG)",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "netskope": {
+    "file": "netskope.png",
+    "name": "Netskope",
+    "source": "https://commons.wikimedia.org/wiki/File:NetskopeLogo.png",
+    "license": "Public domain",
+    "artist": "Netskope",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "c3-ai": {
+    "file": null,
+    "name": "C3 AI",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "signet": {
+    "file": null,
+    "name": "Signet Jewelers",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "american-eagle": {
+    "file": null,
+    "name": "American Eagle",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "five-below": {
+    "file": "five-below.png",
+    "name": "Five Below",
+    "source": "https://commons.wikimedia.org/wiki/File:Five_below_logo.png",
+    "license": "Public domain",
+    "artist": "Five Below",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "inditex": {
+    "file": "inditex.svg",
+    "name": "Inditex",
+    "source": "https://commons.wikimedia.org/wiki/File:Inditex.svg",
+    "license": "Public domain",
+    "artist": "Inditex",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "alzchem-group": {
+    "file": null,
+    "name": "Alzchem Group AG",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "jmdc": {
+    "file": null,
+    "name": "JMDC Inc.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
   }
 }
