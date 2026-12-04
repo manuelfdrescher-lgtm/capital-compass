@@ -2674,5 +2674,125 @@
     "file": null,
     "name": "JMDC Inc.",
     "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "paloalto": {
+    "file": "paloalto.svg",
+    "name": "Palo Alto Networks",
+    "source": "https://commons.wikimedia.org/wiki/File:PaloAltoNetworks_2020_Logo.svg",
+    "license": "Public domain",
+    "artist": "™/®Palo Alto Networks, Inc.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "ionq": {
+    "file": "ionq.svg",
+    "name": "IonQ",
+    "source": "https://commons.wikimedia.org/wiki/File:IonQ_corp_logo.svg",
+    "license": "Public domain",
+    "artist": "IonQ",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "secunet": {
+    "file": null,
+    "name": "Secunet",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "strategy": {
+    "file": "strategy.png",
+    "name": "Strategy",
+    "source": "https://commons.wikimedia.org/wiki/File:Microstrategy-logo.gif",
+    "license": "Public domain",
+    "artist": "MicroStrategy",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "deutscheboerse": {
+    "file": "deutscheboerse.png",
+    "name": "Deutsche Börse",
+    "source": "https://commons.wikimedia.org/wiki/File:Mds-logo-data.png",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "c3ai": {
+    "file": null,
+    "name": "C3 AI",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "dexcom": {
+    "file": null,
+    "name": "DexCom",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "kroger": {
+    "file": "kroger.svg",
+    "name": "Kroger",
+    "source": "https://commons.wikimedia.org/wiki/File:Kroger_logo_(1961-2019).svg",
+    "license": "Public domain",
+    "artist": "Kroger",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "dollargeneral": {
+    "file": "dollargeneral.svg",
+    "name": "Dollar General",
+    "source": "https://commons.wikimedia.org/wiki/File:Dollar_General_logo.svg",
+    "license": "Public domain",
+    "artist": "Dollar General",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "ulta": {
+    "file": "ulta.svg",
+    "name": "Ulta Beauty",
+    "source": "https://commons.wikimedia.org/wiki/File:Ulta_Beauty_logo.svg",
+    "license": "Public domain",
+    "artist": "Ulta Beauty",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "veeva": {
+    "file": "veeva.svg",
+    "name": "Veeva Systems",
+    "source": "https://commons.wikimedia.org/wiki/File:Veeva_Systems_Logo.svg",
+    "license": "Public domain",
+    "artist": "Veeva Systems Inc.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "uipath": {
+    "file": "uipath.svg",
+    "name": "UiPath",
+    "source": "https://commons.wikimedia.org/wiki/File:UiPath_2025_logo.svg",
+    "license": "Public domain",
+    "artist": "UiPath Inc.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "guidewire": {
+    "file": null,
+    "name": "Guidewire",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "docusign": {
+    "file": "docusign.png",
+    "name": "DocuSign",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo-DocuSign.png",
+    "license": "CC BY-SA 4.0",
+    "artist": "docusign",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "hershey": {
+    "file": null,
+    "name": "Hershey",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "workiva": {
+    "file": null,
+    "name": "Workiva Inc.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "gtt": {
+    "file": null,
+    "name": "Gaztransport & Technigaz SA (GTT)",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "cdsl": {
+    "file": null,
+    "name": "Central Depository Services (India) Ltd.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
   }
 }

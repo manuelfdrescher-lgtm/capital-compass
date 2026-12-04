@@ -149,3 +149,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-12-03-morning | Ambarella, Inc. (AMBA (Nasdaq)) | — _(rund 1,5 Milliarden €; Die Fallstudie zeigt, wie ein Lieferengpass bei einem fremden Bauteil die Zahlen eines Chipentwicklers kippen kann)_
 - 2026-12-03-morning | Alzchem Group AG (ACT (Xetra)) | — _(rund 1,56 Milliarden €; Die Fallstudie zeigt, wie sich ein Chemiekonzern durch einen Engpassrohstoff der Rüstungsindustrie neu bewerten lassen kann)_
 - 2026-12-03-morning | JMDC Inc. (4483 (Tokio, Prime)) | — _(rund 1,3 Milliarden €; Die Fallstudie zeigt, wie ein Datenbesitzer mit hohen Fixkosten und niedrigen Grenzkosten wachsen kann, und warum der Markt trotzdem auf die)_
+- 2026-12-04-morning | Workiva Inc. (WK (NYSE)) | — _(rund 3,4 Milliarden €; Workiva sitzt auf der Berichtsebene über dem ERP-System: Die Plattform zieht Zahlen aus Finanz-, Personal- und Vertriebssystemen und verknüp)_
+- 2026-12-04-morning | Gaztransport & Technigaz SA (GTT) (GTT (Euronext Paris)) | — _(rund 7,49 Milliarden €; GTT verdient an jedem großen LNG-Tanker, der mit seinem Membransystem gebaut wird, eine Lizenzgebühr, ohne selbst Schiffe zu bauen)_
+- 2026-12-04-morning | Central Depository Services (India) Ltd. (CDSL (NSE)) | — _(rund 2,93 Milliarden €; CDSL ist Infrastruktur für einen der am schnellsten wachsenden Aktienmärkte der Welt)_

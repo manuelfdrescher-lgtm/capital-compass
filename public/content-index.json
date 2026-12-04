@@ -328,6 +328,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-03-morning/",
       "headline": "Salesforce-Ausblick stellt SAPs wichtigste Wachstumskennzahl auf die Probe"
+    },
+    {
+      "number": 48,
+      "date": "2026-12-04",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-04-morning/",
+      "headline": "Womit SAP sein Geld verdient: Wartung finanziert den Weg in Cloud und KI"
     }
   ],
   "recentStockPicks": [
@@ -1035,7 +1042,22 @@
       "slug": "2026-12-03-morning",
       "name": "JMDC Inc. (4483 (Tokio, Prime))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-04-morning",
+      "name": "Workiva Inc. (WK (NYSE))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-04-morning",
+      "name": "Gaztransport & Technigaz SA (GTT) (GTT (Euronext Paris))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-04-morning",
+      "name": "Central Depository Services (India) Ltd. (CDSL (NSE))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-03T04:56:27.877Z"
+  "lastUpdated": "2026-12-04T05:19:25.811Z"
 }
