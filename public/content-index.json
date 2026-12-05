@@ -335,6 +335,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-04-morning/",
       "headline": "Womit SAP sein Geld verdient: Wartung finanziert den Weg in Cloud und KI"
+    },
+    {
+      "number": 49,
+      "date": "2026-12-05",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-05-morning/",
+      "headline": "So liest man SAPs Zahlen: Der Cloud-Auftragsbestand zeigt das Wachstum von morgen"
     }
   ],
   "recentStockPicks": [
@@ -1057,7 +1064,22 @@
       "slug": "2026-12-04-morning",
       "name": "Central Depository Services (India) Ltd. (CDSL (NSE))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-05-morning",
+      "name": "VusionGroup S.A. (VU (Euronext Paris))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-05-morning",
+      "name": "Duolingo, Inc. (DUOL (Nasdaq))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-05-morning",
+      "name": "Hongfa Technology Co., Ltd. (600885 (Shanghai))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-04T05:19:25.811Z"
+  "lastUpdated": "2026-12-05T04:50:23.753Z"
 }

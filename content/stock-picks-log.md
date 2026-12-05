@@ -152,3 +152,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-12-04-morning | Workiva Inc. (WK (NYSE)) | — _(rund 3,4 Milliarden €; Workiva sitzt auf der Berichtsebene über dem ERP-System: Die Plattform zieht Zahlen aus Finanz-, Personal- und Vertriebssystemen und verknüp)_
 - 2026-12-04-morning | Gaztransport & Technigaz SA (GTT) (GTT (Euronext Paris)) | — _(rund 7,49 Milliarden €; GTT verdient an jedem großen LNG-Tanker, der mit seinem Membransystem gebaut wird, eine Lizenzgebühr, ohne selbst Schiffe zu bauen)_
 - 2026-12-04-morning | Central Depository Services (India) Ltd. (CDSL (NSE)) | — _(rund 2,93 Milliarden €; CDSL ist Infrastruktur für einen der am schnellsten wachsenden Aktienmärkte der Welt)_
+- 2026-12-05-morning | VusionGroup S.A. (VU (Euronext Paris)) | — _(rund 2,4 Mrd. €; Das Geschäftsmodell hat zwei Stufen)_
+- 2026-12-05-morning | Duolingo, Inc. (DUOL (Nasdaq)) | — _(rund 7,0 Mrd. €; Duolingo folgt dem Freemium-Modell, also kostenlos für alle und kostenpflichtig für einen kleinen Teil)_
+- 2026-12-05-morning | Hongfa Technology Co., Ltd. (600885 (Shanghai)) | — _(rund 7,3 Mrd. €; Hongfa verdient an Masse und Fertigungstiefe: Der Konzern baut viele Maschinen und Vorprodukte selbst und kann dadurch günstiger und schnell)_

@@ -2794,5 +2794,41 @@
     "file": null,
     "name": "Central Depository Services (India) Ltd.",
     "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "iren": {
+    "file": "iren.svg",
+    "name": "IREN",
+    "source": "https://commons.wikimedia.org/wiki/File:Iren_Logo.svg",
+    "license": "Public domain",
+    "artist": "Iren S.p.A.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "samsara": {
+    "file": null,
+    "name": "Samsara",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "swissre": {
+    "file": "swissre.svg",
+    "name": "Swiss Re",
+    "source": "https://commons.wikimedia.org/wiki/File:Swiss_Re_2013_logo.svg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "vusiongroup": {
+    "file": null,
+    "name": "VusionGroup S.A.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "duolingo": {
+    "file": null,
+    "name": "Duolingo, Inc.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "hongfa": {
+    "file": null,
+    "name": "Hongfa Technology Co., Ltd.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
   }
 }
