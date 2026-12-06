@@ -342,6 +342,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-05-morning/",
       "headline": "So liest man SAPs Zahlen: Der Cloud-Auftragsbestand zeigt das Wachstum von morgen"
+    },
+    {
+      "number": 50,
+      "date": "2026-12-06",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-06-morning/",
+      "headline": "SAPs Leitbild im KI-Test: Was hinter der Vision der Autonomous Enterprise steckt"
     }
   ],
   "recentStockPicks": [
@@ -1079,7 +1086,22 @@
       "slug": "2026-12-05-morning",
       "name": "Hongfa Technology Co., Ltd. (600885 (Shanghai))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-06-morning",
+      "name": "Soitec S.A. (SOI (Euronext Paris))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-06-morning",
+      "name": "Axogen, Inc. (AXGN (Nasdaq))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-06-morning",
+      "name": "Yonex Co., Ltd. (7906 (Börse Tokio))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-05T04:50:23.753Z"
+  "lastUpdated": "2026-12-06T04:52:35.834Z"
 }

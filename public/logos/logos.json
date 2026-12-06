@@ -2830,5 +2830,51 @@
     "file": null,
     "name": "Hongfa Technology Co., Ltd.",
     "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "soitec": {
+    "file": "soitec.svg",
+    "name": "Soitec",
+    "source": "https://commons.wikimedia.org/wiki/File:Soitec_Logo_2016.svg",
+    "license": "Public domain",
+    "artist": "Soitec SA",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "cheniere": {
+    "file": null,
+    "name": "Cheniere Energy",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "roivant": {
+    "file": null,
+    "name": "Roivant Sciences",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "alexandria": {
+    "file": null,
+    "name": "Alexandria Real Estate",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "mosaic": {
+    "file": null,
+    "name": "Mosaic",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "mercedes-benz": {
+    "file": "mercedes-benz.svg",
+    "name": "Mercedes-Benz Group",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Group_black.svg",
+    "license": "Public domain",
+    "artist": "Mercedes-Benz Group AG",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "axogen": {
+    "file": null,
+    "name": "Axogen, Inc.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "yonex": {
+    "file": null,
+    "name": "Yonex Co., Ltd.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
   }
 }

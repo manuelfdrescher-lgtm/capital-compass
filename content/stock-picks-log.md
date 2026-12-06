@@ -155,3 +155,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-12-05-morning | VusionGroup S.A. (VU (Euronext Paris)) | — _(rund 2,4 Mrd. €; Das Geschäftsmodell hat zwei Stufen)_
 - 2026-12-05-morning | Duolingo, Inc. (DUOL (Nasdaq)) | — _(rund 7,0 Mrd. €; Duolingo folgt dem Freemium-Modell, also kostenlos für alle und kostenpflichtig für einen kleinen Teil)_
 - 2026-12-05-morning | Hongfa Technology Co., Ltd. (600885 (Shanghai)) | — _(rund 7,3 Mrd. €; Hongfa verdient an Masse und Fertigungstiefe: Der Konzern baut viele Maschinen und Vorprodukte selbst und kann dadurch günstiger und schnell)_
+- 2026-12-06-morning | Soitec S.A. (SOI (Euronext Paris)) | — _(rund 3,8 Mrd. €; Soitec verkauft Wafer pro Stück an Chipfertiger, die sie nach aufwendiger Qualifizierung über Jahre einsetzen; ein Lieferantenwechsel kostet)_
+- 2026-12-06-morning | Axogen, Inc. (AXGN (Nasdaq)) | — _(rund 3,5 Mrd. €; Das Geschäftsmodell ähnelt dem eines Spezialpharmaherstellers: Ein eigener Außendienst mit inzwischen über 160 Vertretern betreut rund 3.000)_
+- 2026-12-06-morning | Yonex Co., Ltd. (7906 (Börse Tokio)) | — _(rund 1,1 Mrd. €; Yonex verdient an einer Marke, die im Spitzensport sichtbar ist und im Breitensport Premiumpreise erlaubt: Vertragsspieler gewinnen Turniere)_
