@@ -57,3 +57,51 @@ Begründung: Der Lauf am 29.11. startete um 13:55, obwohl das Wachfenster aus `s
 Betroffene Datei: `scripts/automatik.sh` (Schritt `status`)
 
 Status: wartet auf Manuels OK
+
+## KW49-2026: Kachel-Abgleich um Rechenprüfung und Instrument erweitern
+
+Begründung: Der Vorschlag aus KW48 prüft nur gleiche Werte und das Vorzeichen. In dieser Woche lagen die Fehler in der Rechnung und im Instrument. Der VIX-Schluss vom 30.11. steht am 01.12. mit 21,72 und am 02.12. als Vortag mit 21,96, der Russell 2000 mit 2.756,45 und 2.751,26. Am 03.12. zeigt die Zehnjährige „+0,02 Pp.“ bei 5,05 auf 5,08 Prozent und der VIX „−4,72 %“ statt rechnerisch −5,4 Prozent. Am 04.12. steht EUR/USD unverändert bei 1,0820 mit „−0,3 %“. Gold zeigt an vier Tagen Spot, Dezember-Future, Februar-Future und Kitco-Spot. Vorschlag: Die Prüfung rechnet für jede Kachel mit gleichem label die Veränderung aus dem Wert der Vortagsausgabe und warnt bei mehr als 0,1 Prozentpunkten Abweichung vom delta, bei einem unveränderten Wert mit Richtung und bei einem anderen Instrument in der Notiz als am Vortag. Die Meldung ist ein Hinweis und blockiert nicht.
+
+Betroffene Datei: `scripts/automatik.sh` (Schritt `qa`) oder `src/lib/edition-schema.mjs` (`editorialChecks`)
+
+Status: wartet auf Manuels OK
+
+## KW49-2026: Quellen- und Dopplungsprüfung für den Leitartikel
+
+Begründung: Im Leitartikel vom 05.12. stehen drei Quellen mit tier 3 (sharedeals.de, Börse Global, Trading-Treff), am 01.12. ebenfalls drei, am 04.12. eine. Die Asam-Zahl von 24 Prozent trägt am 05.12. im factcheck das Urteil „unsicher“ und steht trotzdem im Schlussabsatz und in der watchlist. Im Leitartikel vom 03.12. steht die Salesforce-Jahresprognose „46,25 bis 46,40 Milliarden Dollar“ nach dem Presse-Abgleich in zwei aufeinanderfolgenden Absätzen. In den Kachelnotizen stehen Dimsum Daily, Bloomingbit, FX168, Sankyung Today und TradingKey. Vorschlag: Die Prüfung warnt bei einer tier-3-Quelle im Artikel mit ressort „titelseite“, bei einem Namen aus einer pflegbaren Sperrliste in einer Kachelnotiz, bei zwei fast gleichen Sätzen in einem Artikel und bei einem factcheck „unsicher“, dessen Kernzahl im letzten Absatz oder in der watchlist wieder auftaucht.
+
+Betroffene Datei: `src/lib/edition-schema.mjs` (`editorialChecks`)
+
+Status: wartet auf Manuels OK
+
+## KW49-2026: Stil-Zähler je Ausgabe
+
+Begründung: Die Regel vom 29.11. hat „Interpretation:“ beseitigt (30.11. noch 48 Treffer, danach keiner), die Ersatzformel wurde aber zur Schablone. „Das spricht dafür, dass“ steht am 02.12. in 24 von 25 Artikeln, zusammen mit „Für Anleger heißt das“ in 18. Am 06.12. haben 19 von 21 Artikeln mehr als zwei Quellenklammern mit Datum, der Leitartikel hat zehn. Am 30.11. sind 18 von 20 Vorspännen länger als 220 Zeichen. Vorschlag als Ergänzung zum Sperrwort-Vorschlag aus KW48: ein nicht blockierender Zähler je Ausgabe für beide Formeln (Hinweis ab vier Artikeln und bei beiden im selben Artikel), für dek über 220 Zeichen, für Sätze über 45 Wörter und für mehr als zwei Quellenklammern mit Datum je Artikel. „Interpretation:“ und „Bemerkenswert:“ werden blockierend.
+
+Betroffene Dateien: `src/lib/edition-schema.mjs` (`editorialChecks`), `scripts/validate.mjs`
+
+Status: wartet auf Manuels OK
+
+## KW49-2026: Lesender Suchschritt für die Textfelder einer Ausgabe
+
+Begründung: Die Ausgabe-Dateien sind je rund 500 KB groß, weil die Kursreihen mit einem Wert je Zeile darin stehen. Der Stilprüfer konnte deshalb nur rund sieben von 146 Artikeln lesen und die verlangte Suche nach den festen Sperrwörtern nicht ausführen. Der Inhaltsprüfer las außer den Leitartikeln nur Stichproben. Vorschlag: ein rein lesender Schritt, etwa `stil-suche <DATUM>`, der nur headline, dek, body, mechanik, lehre, sapBezug, factcheck, Kachelnotizen und Bildunterschriften ausgibt und die Treffer für die festen Wörter und Formeln zählt. Das erlaubt eine vollständige Prüfung und spart Lesekosten.
+
+Betroffene Datei: `scripts/automatik.sh` (neuer Schritt)
+
+Status: wartet auf Manuels OK
+
+## KW49-2026: Tokenbericht mit Zügen und Kontext je Hilfsagent und Live-Uhrzeit
+
+Begründung: Die Hilfsagenten stellen an jedem Tag mehr Züge als der Hauptlauf (06.12.: 80 Hauptzüge und 187 Hilfszüge), der Bericht zeigt sie aber nur als Summe. Der Lauf vom 06.12. kostet mit 80 Hauptzügen 34,5 Mio Kontext, der vom 01.12. mit 106 Hauptzügen 28,4 Mio. Wo der Unterschied entsteht, ist nicht sichtbar. Vorschlag als Ergänzung zum Tokenbericht-Vorschlag aus KW48: eine Zeile je Hilfsagent (Presse, Bilder, weitere) mit Zügen, Kontext und häufigsten Werkzeugen, dazu die Live-Uhrzeit aus `qa/laufstand.md`. Das Skript bleibt rein lesend.
+
+Betroffene Datei: `scripts/tokenbericht.py`
+
+Status: wartet auf Manuels OK
+
+## KW49-2026: Abmeldung einer Zeitung als eigenes Ergebnis mit Einmal-Ping
+
+Begründung: Am 05.12. und 06.12. stand bei wiwo.de/themen/sap „nicht lesbar: abgemeldet“ im Presse-Bericht, alle SAP-Stücke zeigten „Lorem ipsum“. Die Bitte um Neuanmeldung stand nur in der Datei, der zweite Tag lief mit derselben Lücke. Vorschlag: `presse-pruefen` gibt bei diesem Eintrag ein eigenes Ergebnis aus, etwa PRESSE_ABGEMELDET mit dem Namen der Zeitung, und nutzt den vorhandenen Einmal-Ping des Deploy-Laufs für eine Nachricht an Manuel. Die Anmeldung selbst bleibt Handarbeit.
+
+Betroffene Datei: `scripts/automatik.sh` (Schritt `presse-pruefen`)
+
+Status: wartet auf Manuels OK

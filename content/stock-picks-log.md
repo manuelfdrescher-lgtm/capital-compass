@@ -158,3 +158,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-12-06-morning | Soitec S.A. (SOI (Euronext Paris)) | — _(rund 3,8 Mrd. €; Soitec verkauft Wafer pro Stück an Chipfertiger, die sie nach aufwendiger Qualifizierung über Jahre einsetzen; ein Lieferantenwechsel kostet)_
 - 2026-12-06-morning | Axogen, Inc. (AXGN (Nasdaq)) | — _(rund 3,5 Mrd. €; Das Geschäftsmodell ähnelt dem eines Spezialpharmaherstellers: Ein eigener Außendienst mit inzwischen über 160 Vertretern betreut rund 3.000)_
 - 2026-12-06-morning | Yonex Co., Ltd. (7906 (Börse Tokio)) | — _(rund 1,1 Mrd. €; Yonex verdient an einer Marke, die im Spitzensport sichtbar ist und im Breitensport Premiumpreise erlaubt: Vertragsspieler gewinnen Turniere)_
+- 2026-12-07-morning | RENK Group AG (R3NK (Xetra)) | — _(rund 3,7 Mrd. €; RENK, der Augsburger Getriebehersteller, ist ein eigenständiges börsennotiertes Unternehmen und kein Teil von Rheinmetall)_
+- 2026-12-07-morning | Doximity, Inc. (DOCS (NYSE)) | — _(rund 4,8 Mrd. €; Das Geschäftsmodell ist ein Netzwerkeffekt mit sehr hoher Marge: Ärzte nutzen die Werkzeuge kostenlos, Pharmakonzerne zahlen für den Zugang )_
+- 2026-12-07-morning | HORIBA, Ltd. (6856 (Tokyo Stock Exchange)) | — _(rund 4,8 Mrd. €; HORIBA liefert seine Regler an Hersteller von Chipanlagen, die sie fest in ihre Maschinen einbauen; eine einmal qualifizierte Komponente wir)_

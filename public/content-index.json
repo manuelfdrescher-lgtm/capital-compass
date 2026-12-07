@@ -349,6 +349,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-06-morning/",
       "headline": "SAPs Leitbild im KI-Test: Was hinter der Vision der Autonomous Enterprise steckt"
+    },
+    {
+      "number": 51,
+      "date": "2026-12-07",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-07-morning/",
+      "headline": "KI-Agenten stellen das Software-Abo pro Nutzer infrage, SAP setzt auf Verbrauchspreise"
     }
   ],
   "recentStockPicks": [
@@ -1101,7 +1108,22 @@
       "slug": "2026-12-06-morning",
       "name": "Yonex Co., Ltd. (7906 (Börse Tokio))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-07-morning",
+      "name": "RENK Group AG (R3NK (Xetra))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-07-morning",
+      "name": "Doximity, Inc. (DOCS (NYSE))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-07-morning",
+      "name": "HORIBA, Ltd. (6856 (Tokyo Stock Exchange))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-06T04:52:35.834Z"
+  "lastUpdated": "2026-12-07T05:00:27.940Z"
 }
