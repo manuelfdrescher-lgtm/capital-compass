@@ -356,6 +356,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-07-morning/",
       "headline": "KI-Agenten stellen das Software-Abo pro Nutzer infrage, SAP setzt auf Verbrauchspreise"
+    },
+    {
+      "number": 52,
+      "date": "2026-12-08",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-08-morning/",
+      "headline": "Ohne verlässliche Daten kein Agent: Mit diesem Argument verteidigt SAP sein Geschäft"
     }
   ],
   "recentStockPicks": [
@@ -1123,7 +1130,22 @@
       "slug": "2026-12-07-morning",
       "name": "HORIBA, Ltd. (6856 (Tokyo Stock Exchange))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-08-morning",
+      "name": "WD-40 Company (WDFC (Nasdaq))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-08-morning",
+      "name": "Fluidra, S.A. (FDR (Bolsa de Madrid))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-08-morning",
+      "name": "Kurita Water Industries Ltd. (6370 (Tokio, Prime))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-07T05:00:27.940Z"
+  "lastUpdated": "2026-12-08T04:52:18.415Z"
 }

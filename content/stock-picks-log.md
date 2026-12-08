@@ -161,3 +161,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-12-07-morning | RENK Group AG (R3NK (Xetra)) | — _(rund 3,7 Mrd. €; RENK, der Augsburger Getriebehersteller, ist ein eigenständiges börsennotiertes Unternehmen und kein Teil von Rheinmetall)_
 - 2026-12-07-morning | Doximity, Inc. (DOCS (NYSE)) | — _(rund 4,8 Mrd. €; Das Geschäftsmodell ist ein Netzwerkeffekt mit sehr hoher Marge: Ärzte nutzen die Werkzeuge kostenlos, Pharmakonzerne zahlen für den Zugang )_
 - 2026-12-07-morning | HORIBA, Ltd. (6856 (Tokyo Stock Exchange)) | — _(rund 4,8 Mrd. €; HORIBA liefert seine Regler an Hersteller von Chipanlagen, die sie fest in ihre Maschinen einbauen; eine einmal qualifizierte Komponente wir)_
+- 2026-12-08-morning | WD-40 Company (WDFC (Nasdaq)) | — _(rund 2,9 Mrd. €; WD-40 ist ein Lehrstück für ein kapitalarmes Markengeschäft)_
+- 2026-12-08-morning | Fluidra, S.A. (FDR (Bolsa de Madrid)) | — _(rund 3,5 Mrd. €; Fluidra ist ein Fall, in dem der Markt den schwachen Neubau stärker gewichtet als das stabile Ersatzgeschäft)_
+- 2026-12-08-morning | Kurita Water Industries Ltd. (6370 (Tokio, Prime)) | — _(rund 3,3 Mrd. €; Kurita ist eine Fallstudie für den Unterschied zwischen Auftragsboom und Gewinnqualität)_

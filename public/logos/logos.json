@@ -2914,5 +2914,49 @@
     "file": null,
     "name": "HORIBA, Ltd.",
     "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "circle": {
+    "file": null,
+    "name": "Circle",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "riot-platforms": {
+    "file": null,
+    "name": "Riot Platforms",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "tkms": {
+    "file": "tkms.svg",
+    "name": "TKMS",
+    "source": "https://commons.wikimedia.org/wiki/File:Thyssenkrupp_AG_Logo_2015.svg",
+    "license": "Public domain",
+    "artist": "thyssenkrupp AG",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "stabilus": {
+    "file": "stabilus.svg",
+    "name": "Stabilus",
+    "source": "https://commons.wikimedia.org/wiki/File:Stabilus.svg",
+    "license": "Public domain",
+    "artist": "Stabilus SE",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "novo-nordisk": {
+    "file": null,
+    "name": "Novo Nordisk",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "fluidra": {
+    "file": null,
+    "name": "Fluidra, S.A.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "kurita-water": {
+    "file": "kurita-water.svg",
+    "name": "Kurita Water Industries Ltd.",
+    "source": "https://commons.wikimedia.org/wiki/File:Kurita_company_logo.svg",
+    "license": "Public domain",
+    "artist": "Kurita Water Industries",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
   }
 }

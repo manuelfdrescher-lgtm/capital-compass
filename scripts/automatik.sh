@@ -41,7 +41,14 @@ case "$schritt" in
     ;;
 
   tabs-aufraeumen)
-    # Schließt am Ende jedes Laufs alle Tabs, die Läufe öffnen: leere Tabs, ChatGPT, Cowork-Seite, Presse-Seiten
+    # Schließt am Ende jedes Laufs alle Tabs, die Läufe öffnen: leere Tabs, ChatGPT, Cowork-Seite, Presse-Seiten.
+    # Falle (07.12.): Laufen verwaiste unsichtbare Test-Chromes (headless, Profil .../T/proof-*), spricht AppleScript
+    # mit einem davon statt mit Manuels Chrome und schließt nichts. Solche Reste (älter als 1 Stunde) zuerst beenden.
+    for p in $(pgrep -f "Contents/MacOS/Google Chrome --headless=new .*user-data-dir=/var/folders/.*/T/proof-"); do
+      alter=$(ps -o etime= -p "$p" | tr -d ' ')
+      case "$alter" in *-*|*:*:*) kill "$p" && echo "VERWAISTES_HINTERGRUND_CHROME_BEENDET: $p ($alter)";; esac
+    done
+    sleep 2
     osascript <<'OSA'
 tell application "Google Chrome"
   set n to 0
@@ -54,7 +61,11 @@ tell application "Google Chrome"
       end if
     end repeat
   end repeat
-  return "TABS_GESCHLOSSEN: " & n
+  set offen to 0
+  repeat with w in (every window)
+    set offen to offen + (count of tabs of w)
+  end repeat
+  return "TABS_GESCHLOSSEN: " & n & " | OFFEN_GEBLIEBEN: " & offen
 end tell
 OSA
     ;;

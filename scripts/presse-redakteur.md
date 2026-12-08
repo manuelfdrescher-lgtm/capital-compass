@@ -17,7 +17,9 @@ Manuel ist bei allen dreien in Chrome eingeloggt. Lade die Chrome-Werkzeuge mit 
 5. https://www.ft.com/
 6. https://www.ft.com/stream/166623cd-685e-4fc3-946d-9e67c9a4041d
 
-- Schlagzeilen per JavaScript aus den Links lesen (Text und Adresse, ohne Parameter). In `browser_batch` wird jede Ausgabe nach rund 800 Zeichen abgeschnitten, also in Stücken abholen oder einzelne `javascript_tool`-Aufrufe nehmen.
+- Schlagzeilen je Seite mit GENAU EINEM `javascript_tool`-Aufruf lesen (nicht in `browser_batch`, dort wird nach rund 800 Zeichen abgeschnitten), nach dem Scrollen bis unten:
+  `[...document.querySelectorAll('a')].map(a=>({t:a.innerText.trim().replace(/\s+/g,' '),u:a.href.split('?')[0].split('#')[0]})).filter(x=>x.t.length>30&&x.t.length<220).filter((x,i,arr)=>arr.findIndex(y=>y.u===x.u)===i).slice(0,70).map(x=>x.t+' | '+x.u).join('\n')`
+  Das liefert alle Schlagzeilen der Seite mit Adresse. Nicht zusätzlich in Stücken nachlesen.
 - Mit den Artikeln der Ausgabe vergleichen. Bis zu 6 Stücke der letzten 48 Stunden ganz lesen, SAP immer zuerst. Volltexte mit `get_page_text` außerhalb von `browser_batch` lesen. Liest `get_page_text` direkt nach `navigate` noch die alte Seite, einmal wiederholen.
 - Ist eine Seite nicht lesbar oder ausgeloggt, weitermachen und es im Bericht vermerken. Nie Passwörter eingeben, nie Logins anstoßen.
 
