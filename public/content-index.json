@@ -363,6 +363,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-08-morning/",
       "headline": "Ohne verlässliche Daten kein Agent: Mit diesem Argument verteidigt SAP sein Geschäft"
+    },
+    {
+      "number": 53,
+      "date": "2026-12-09",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-09-morning/",
+      "headline": "Ziel statt Menü: Wie SAP mit Joule Work die Bedienung seiner Software neu erfindet"
     }
   ],
   "recentStockPicks": [
@@ -1145,7 +1152,22 @@
       "slug": "2026-12-08-morning",
       "name": "Kurita Water Industries Ltd. (6370 (Tokio, Prime))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-09-morning",
+      "name": "AIXTRON SE (AIXA (Xetra))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-09-morning",
+      "name": "Cognex Corporation (CGNX (Nasdaq))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-09-morning",
+      "name": "Indian Energy Exchange Ltd (IEX (NSE, BSE))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-08T04:52:18.415Z"
+  "lastUpdated": "2026-12-09T04:52:21.381Z"
 }

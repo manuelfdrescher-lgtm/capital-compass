@@ -2958,5 +2958,107 @@
     "license": "Public domain",
     "artist": "Kurita Water Industries",
     "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "charter": {
+    "file": "charter.svg",
+    "name": "Charter Communications",
+    "source": "https://commons.wikimedia.org/wiki/File:Charter_Communications_Logo.svg",
+    "license": "Public domain",
+    "artist": "Charter Communications",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "comcast": {
+    "file": "comcast.svg",
+    "name": "Comcast",
+    "source": "https://commons.wikimedia.org/wiki/File:Comcast.svg",
+    "license": "Public domain",
+    "artist": "Comcast Corporation",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "sailpoint": {
+    "file": null,
+    "name": "SailPoint",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "toll-brothers": {
+    "file": "toll-brothers.svg",
+    "name": "Toll Brothers",
+    "source": "https://commons.wikimedia.org/wiki/File:Toll_Brothers.svg",
+    "license": "Public domain",
+    "artist": "Kalel2007",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "kokusai-electric": {
+    "file": "kokusai-electric.svg",
+    "name": "Kokusai Electric",
+    "source": "https://commons.wikimedia.org/wiki/File:Kokusai_electric_logo.svg",
+    "license": "Public domain",
+    "artist": "株式会社KOKUSAI ELECTRIC / KOKUSAI ELECTRIC CORPORATION",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "duerr": {
+    "file": null,
+    "name": "Dürr",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "schott-pharma": {
+    "file": null,
+    "name": "Schott Pharma",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "thyssenkrupp": {
+    "file": "thyssenkrupp.svg",
+    "name": "Thyssenkrupp",
+    "source": "https://commons.wikimedia.org/wiki/File:Thyssenkrupp_AG_Logo_2015.svg",
+    "license": "Public domain",
+    "artist": "thyssenkrupp AG",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "dassault-aviation": {
+    "file": "dassault-aviation.png",
+    "name": "Dassault Aviation",
+    "source": "https://commons.wikimedia.org/wiki/File:Dassault_Aviation_Logo.jpg",
+    "license": "Public domain",
+    "artist": "Dassault Aviation",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "hsbc": {
+    "file": "hsbc.svg",
+    "name": "HSBC",
+    "source": "https://commons.wikimedia.org/wiki/File:HSBC_logo_(2018).svg",
+    "license": "Public domain",
+    "artist": "HSBC",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "nexon": {
+    "file": "nexon.svg",
+    "name": "Nexon",
+    "source": "https://commons.wikimedia.org/wiki/File:Nexon.svg",
+    "license": "Public domain",
+    "artist": "Nexon Corporation",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "fujitsu": {
+    "file": "fujitsu.svg",
+    "name": "Fujitsu",
+    "source": "https://commons.wikimedia.org/wiki/File:Fujitsu-Logo.svg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "us-treasury": {
+    "file": null,
+    "name": "US-Rendite 2 Jahre",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "bund": {
+    "file": null,
+    "name": "Bundesanleihe 10 Jahre",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "indian-energy-exchange": {
+    "file": null,
+    "name": "Indian Energy Exchange Ltd",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
   }
 }

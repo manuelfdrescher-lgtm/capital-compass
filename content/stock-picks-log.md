@@ -164,3 +164,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-12-08-morning | WD-40 Company (WDFC (Nasdaq)) | — _(rund 2,9 Mrd. €; WD-40 ist ein Lehrstück für ein kapitalarmes Markengeschäft)_
 - 2026-12-08-morning | Fluidra, S.A. (FDR (Bolsa de Madrid)) | — _(rund 3,5 Mrd. €; Fluidra ist ein Fall, in dem der Markt den schwachen Neubau stärker gewichtet als das stabile Ersatzgeschäft)_
 - 2026-12-08-morning | Kurita Water Industries Ltd. (6370 (Tokio, Prime)) | — _(rund 3,3 Mrd. €; Kurita ist eine Fallstudie für den Unterschied zwischen Auftragsboom und Gewinnqualität)_
+- 2026-12-09-morning | AIXTRON SE (AIXA (Xetra)) | — _(rund 3,2 Mrd. €; Aixtron ist eine Fallstudie für einen Zykliker, dessen Absatzmärkte gerade die Führung wechseln)_
+- 2026-12-09-morning | Cognex Corporation (CGNX (Nasdaq)) | — _(rund 7,6 Mrd. €; Cognex zeigt, wie ein Spezialist nach einer langen Flaute Ertragskraft zurückgewinnt)_
+- 2026-12-09-morning | Indian Energy Exchange Ltd (IEX (NSE, BSE)) | — _(rund 0,96 Mrd. €; IEX ist ein Lehrstück dafür, wie Regulierung den Wert eines Netzwerkmonopols bestimmt)_
