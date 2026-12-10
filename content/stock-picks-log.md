@@ -167,3 +167,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-12-09-morning | AIXTRON SE (AIXA (Xetra)) | — _(rund 3,2 Mrd. €; Aixtron ist eine Fallstudie für einen Zykliker, dessen Absatzmärkte gerade die Führung wechseln)_
 - 2026-12-09-morning | Cognex Corporation (CGNX (Nasdaq)) | — _(rund 7,6 Mrd. €; Cognex zeigt, wie ein Spezialist nach einer langen Flaute Ertragskraft zurückgewinnt)_
 - 2026-12-09-morning | Indian Energy Exchange Ltd (IEX (NSE, BSE)) | — _(rund 0,96 Mrd. €; IEX ist ein Lehrstück dafür, wie Regulierung den Wert eines Netzwerkmonopols bestimmt)_
+- 2026-12-10-morning | Impinj Inc. (PI (Nasdaq)) | — _(rund 5,4 Mrd. €; Impinj ist eine Fallstudie für einen Halbleiterspezialisten mit hohem Fixkostenanteil, bei dem jede zusätzliche Stückzahl überproportional i)_
+- 2026-12-10-morning | Ambu A/S (AMBU B (Nasdaq Kopenhagen)) | — _(rund 3,2 Mrd. €; Ambu ist eine Fallstudie für einen Pionier, der nach Jahren mit Margenproblemen in die Phase der Ertragsernte eintritt)_
+- 2026-12-10-morning | Cosmax Inc. (192820 (Korea Exchange, Kospi)) | — _(rund 2,7 Mrd. €; Cosmax ist eine Fallstudie für einen Auftragsfertiger, der von einem Konsumtrend profitiert, ohne selbst das Markenrisiko zu tragen)_

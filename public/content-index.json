@@ -370,6 +370,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-09-morning/",
       "headline": "Ziel statt Menü: Wie SAP mit Joule Work die Bedienung seiner Software neu erfindet"
+    },
+    {
+      "number": 54,
+      "date": "2026-12-10",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-10-morning/",
+      "headline": "Fünf Domänen, ein System: Wie SAPs Autonomous Suite Routinearbeit an Agenten übergibt"
     }
   ],
   "recentStockPicks": [
@@ -1167,7 +1174,22 @@
       "slug": "2026-12-09-morning",
       "name": "Indian Energy Exchange Ltd (IEX (NSE, BSE))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-10-morning",
+      "name": "Impinj Inc. (PI (Nasdaq))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-10-morning",
+      "name": "Ambu A/S (AMBU B (Nasdaq Kopenhagen))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-10-morning",
+      "name": "Cosmax Inc. (192820 (Korea Exchange, Kospi))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-09T04:52:21.381Z"
+  "lastUpdated": "2026-12-10T04:55:27.689Z"
 }
