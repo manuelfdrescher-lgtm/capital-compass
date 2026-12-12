@@ -170,3 +170,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-12-10-morning | Impinj Inc. (PI (Nasdaq)) | — _(rund 5,4 Mrd. €; Impinj ist eine Fallstudie für einen Halbleiterspezialisten mit hohem Fixkostenanteil, bei dem jede zusätzliche Stückzahl überproportional i)_
 - 2026-12-10-morning | Ambu A/S (AMBU B (Nasdaq Kopenhagen)) | — _(rund 3,2 Mrd. €; Ambu ist eine Fallstudie für einen Pionier, der nach Jahren mit Margenproblemen in die Phase der Ertragsernte eintritt)_
 - 2026-12-10-morning | Cosmax Inc. (192820 (Korea Exchange, Kospi)) | — _(rund 2,7 Mrd. €; Cosmax ist eine Fallstudie für einen Auftragsfertiger, der von einem Konsumtrend profitiert, ohne selbst das Markenrisiko zu tragen)_
+- 2026-12-12-morning | Nordic Semiconductor ASA (NOD (Oslo Børs)) | — _(rund 3,3 Milliarden Euro; Nordic ist eine Fallstudie für operativen Hebel nach einem Lagerzyklus)_
+- 2026-12-12-morning | Inspire Medical Systems, Inc. (INSP (NYSE)) | — _(rund 1,5 Milliarden Euro; Inspire ist eine Fallstudie dafür, wie ein dominanter Nischenanbieter an Abrechnungsregeln und überhöhten Erwartungen ins Stocken geraten ka)_
+- 2026-12-12-morning | IndiaMART InterMESH Ltd. (INDIAMART (NSE)) | — _(rund 0,9 Milliarden Euro; IndiaMART ist eine Fallstudie für ein Plattformgeschäft, das der Markt kaum noch Wachstum zutraut)_

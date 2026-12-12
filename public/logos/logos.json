@@ -3154,5 +3154,56 @@
     "file": null,
     "name": "Cosmax Inc.",
     "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "unitedairlines": {
+    "file": "unitedairlines.svg",
+    "name": "United Airlines",
+    "source": "https://commons.wikimedia.org/wiki/File:United_Airlines_wordmark.svg",
+    "license": "Public domain",
+    "artist": "United Airlines, Inc.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "rh": {
+    "file": null,
+    "name": "RH",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "minimax": {
+    "file": null,
+    "name": "MiniMax",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "geely": {
+    "file": "geely.svg",
+    "name": "Geely",
+    "source": "https://commons.wikimedia.org/wiki/File:Geely_Logo_2022.svg",
+    "license": "Public domain",
+    "artist": "Farzam.akbarian86",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "aker": {
+    "file": null,
+    "name": "Aker",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "anta": {
+    "file": null,
+    "name": "Anta Sports",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "nordicsemi": {
+    "file": null,
+    "name": "Nordic Semiconductor ASA",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "inspiremedical": {
+    "file": null,
+    "name": "Inspire Medical Systems, Inc.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "indiamart": {
+    "file": null,
+    "name": "IndiaMART InterMESH Ltd.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
   }
 }
