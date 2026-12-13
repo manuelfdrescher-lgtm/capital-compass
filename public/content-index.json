@@ -384,6 +384,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-12-morning/",
       "headline": "Werkbank für Agenten: Wie SAP mit Joule Studio und n8n ein Ökosystem um seine Daten baut"
+    },
+    {
+      "number": 56,
+      "date": "2026-12-13",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-13-morning/",
+      "headline": "Rechnen statt reden: SAP baut eigene KI-Modelle für Tabellen und kauft Sprachmodelle ein"
     }
   ],
   "recentStockPicks": [
@@ -1211,7 +1218,22 @@
       "slug": "2026-12-12-morning",
       "name": "IndiaMART InterMESH Ltd. (INDIAMART (NSE))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-13-morning",
+      "name": "Harvia Oyj (HARVIA (Nasdaq Helsinki))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-13-morning",
+      "name": "AtriCure, Inc. (ATRC (Nasdaq))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-13-morning",
+      "name": "Sansan, Inc. (4443 (Tokyo Stock Exchange, Prime))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-12T13:01:40.423Z"
+  "lastUpdated": "2026-12-13T04:53:22.357Z"
 }

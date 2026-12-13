@@ -3205,5 +3205,52 @@
     "file": null,
     "name": "IndiaMART InterMESH Ltd.",
     "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "deltaelectronics": {
+    "file": "deltaelectronics.png",
+    "name": "Delta Electronics",
+    "source": "https://commons.wikimedia.org/wiki/File:DELTA_Electronics_Logo.png",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "accenture": {
+    "file": "accenture.svg",
+    "name": "Accenture plc",
+    "source": "https://commons.wikimedia.org/wiki/File:Accenture.svg",
+    "license": "Public domain",
+    "artist": "Accenture",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "nike": {
+    "file": "nike.svg",
+    "name": "Nike, Inc.",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg",
+    "license": "Public domain",
+    "artist": "Carolyn Davidson, Nike",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "sun-pharma": {
+    "file": "sun-pharma.png",
+    "name": "Sun Pharmaceutical Industries",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_Sun_Pharmaceutical.png",
+    "license": "Public domain",
+    "artist": "Sun Pharma",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "harvia": {
+    "file": null,
+    "name": "Harvia Oyj",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "atricure": {
+    "file": null,
+    "name": "AtriCure, Inc.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "sansan": {
+    "file": null,
+    "name": "Sansan, Inc.",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
   }
 }

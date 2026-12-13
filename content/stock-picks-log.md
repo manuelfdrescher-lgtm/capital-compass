@@ -173,3 +173,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-12-12-morning | Nordic Semiconductor ASA (NOD (Oslo Børs)) | — _(rund 3,3 Milliarden Euro; Nordic ist eine Fallstudie für operativen Hebel nach einem Lagerzyklus)_
 - 2026-12-12-morning | Inspire Medical Systems, Inc. (INSP (NYSE)) | — _(rund 1,5 Milliarden Euro; Inspire ist eine Fallstudie dafür, wie ein dominanter Nischenanbieter an Abrechnungsregeln und überhöhten Erwartungen ins Stocken geraten ka)_
 - 2026-12-12-morning | IndiaMART InterMESH Ltd. (INDIAMART (NSE)) | — _(rund 0,9 Milliarden Euro; IndiaMART ist eine Fallstudie für ein Plattformgeschäft, das der Markt kaum noch Wachstum zutraut)_
+- 2026-12-13-morning | Harvia Oyj (HARVIA (Nasdaq Helsinki)) | — _(rund 685 Millionen €; Harvia ist eine Fallstudie für einen Konsumgüterhersteller, der in einem zersplitterten Nischenmarkt über Skalenvorteile und Vertriebsbreite)_
+- 2026-12-13-morning | AtriCure, Inc. (ATRC (Nasdaq)) | — _(rund 2,8 Milliarden €; AtriCure ist eine Fallstudie für operativen Hebel in der Medizintechnik: Ein Hersteller mit hoher Bruttomarge erreicht die Gewinnschwelle, u)_
+- 2026-12-13-morning | Sansan, Inc. (4443 (Tokyo Stock Exchange, Prime)) | — _(rund 1,3 Milliarden €; Sansan ist eine Fallstudie für ein japanisches Software-Abo-Modell, das von der Wachstums- in die Gewinnphase wechselt)_
