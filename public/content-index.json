@@ -391,6 +391,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-13-morning/",
       "headline": "Rechnen statt reden: SAP baut eigene KI-Modelle für Tabellen und kauft Sprachmodelle ein"
+    },
+    {
+      "number": 57,
+      "date": "2026-12-14",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-14-morning/",
+      "headline": "Prognose, Bestand, Preis: Wie SAP mit Industry AI den Handel automatisieren will"
     }
   ],
   "recentStockPicks": [
@@ -1233,7 +1240,22 @@
       "slug": "2026-12-13-morning",
       "name": "Sansan, Inc. (4443 (Tokyo Stock Exchange, Prime))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-14-morning",
+      "name": "Mips AB (publ) (MIPS (Nasdaq Stockholm))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-14-morning",
+      "name": "Vericel Corporation (VCEL (Nasdaq))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-14-morning",
+      "name": "Triveni Turbine Ltd (TRITURBINE (NSE, Mumbai))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-13T04:53:22.357Z"
+  "lastUpdated": "2026-12-14T04:50:22.218Z"
 }

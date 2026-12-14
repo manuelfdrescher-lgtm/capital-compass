@@ -3252,5 +3252,54 @@
     "file": null,
     "name": "Sansan, Inc.",
     "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "jejuair": {
+    "file": "jejuair.svg",
+    "name": "Jeju Air",
+    "source": "https://commons.wikimedia.org/wiki/File:Jeju_Air_Logo.svg",
+    "license": "Public domain",
+    "artist": "Jeju Air, Vectorization:  Jeromi Mikhael",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "koreanair": {
+    "file": "koreanair.svg",
+    "name": "Korean Air",
+    "source": "https://commons.wikimedia.org/wiki/File:Korean_Air_2025.svg",
+    "license": "Public domain",
+    "artist": "Korean Air (designed by Lippincott)",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "wuxibiologics": {
+    "file": null,
+    "name": "WuXi Biologics",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "bakerhughes": {
+    "file": null,
+    "name": "Baker Hughes Company",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "freseniusmedicalcare": {
+    "file": "freseniusmedicalcare.svg",
+    "name": "Fresenius Medical Care AG",
+    "source": "https://commons.wikimedia.org/wiki/File:Fresenius_Medical_Care_logo.svg",
+    "license": "Public domain",
+    "artist": "Fresenius Medical Care",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "mips": {
+    "file": null,
+    "name": "Mips AB (publ)",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "vericel": {
+    "file": null,
+    "name": "Vericel Corporation",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "triveniturbine": {
+    "file": null,
+    "name": "Triveni Turbine Ltd",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
   }
 }

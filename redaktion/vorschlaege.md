@@ -105,3 +105,19 @@ Begründung: Am 05.12. und 06.12. stand bei wiwo.de/themen/sap „nicht lesbar: 
 Betroffene Datei: `scripts/automatik.sh` (Schritt `presse-pruefen`)
 
 Status: wartet auf Manuels OK
+
+## KW50-2026: Ausfall und Verspätung im Laufstand sichtbar machen und um 7 Uhr melden
+
+Begründung: Am 11.12. startete kein Lauf, am 12.12. erst um 13:47. Beides steht nur indirekt in `qa/laufstand.md`: Die Zeile für den 11.12. fehlt, und der 12.12. trägt „LIVE_OK 14:15“. Der Tokenbericht zählt für sieben Tage sechs Läufe, einen Presse-Bericht für den 11.12. gibt es nicht. Die Regeln der Lernliste greifen erst, wenn ein Lauf startet. Vorschlag in zwei Teilen. Erstens schreibt der Schritt `fertig` bei Start nach 7 Uhr „VERSPÄTET, Start <Uhrzeit>“ in die Laufstand-Zeile. Zweitens prüft eine vom Lauf unabhängige Zeitsteuerung um 7:00, ob die Zeile des Tages fehlt, schreibt dann „<Datum> | AUSGEFALLEN, kein Start bis 07:00“ in `qa/laufstand.md` und löst den vorhandenen Einmal-Ping aus. So fällt ein zweiter Fehlstart in Folge wie am 12.12. am selben Morgen auf. Die Ursache des Ausfalls vom 11.12. ist aus den Dateien nicht ablesbar und müsste dabei geklärt werden (Wachfenster, geschlossener Deckel). Der Vorschlag ergänzt die beiden offenen Vorschläge aus KW48 zum Kennzeichen im Tokenbericht und zum Schritt `status`.
+
+Betroffene Dateien: `scripts/automatik.sh` (Schritt `fertig`), `scripts/morgens-wach-einrichten.sh` (Prüfung um 7:00)
+
+Status: wartet auf Manuels OK
+
+## KW50-2026: Tokenbericht zerlegt den Startkontext
+
+Begründung: Der Startkontext liegt an allen sechs Lauftagen bei 89k bis 95k und damit bei rund zwei Dritteln des Höchststands von 132k bis 151k, bevor der erste Zug läuft. Bei 58 bis 80 Hauptzügen trägt er einen großen Teil der 24,1 bis 31,4 Mio Kontext je Lauf. Welche Dateien ihn füllen, zeigt der Bericht nicht. Vorschlag: `tokenbericht` nennt die Größe der beim Start geladenen Dateien (Anleitung, Lernliste, Vortagsausgaben). Die Aufschlüsselung nach Presse-Helfer und Bild-Helfer ist schon im Vorschlag aus KW49 enthalten und bleibt nötig: Die Hilfszüge liegen bei 117 bis 174 je Lauf und erscheinen weiter nur als Summe. Mit beiden Teilen kann die Konferenz am größten Posten kürzen, ohne Presse-Lektüre oder Bildprüfung anzutasten. Das Skript bleibt rein lesend.
+
+Betroffene Datei: `scripts/tokenbericht.py`
+
+Status: wartet auf Manuels OK
