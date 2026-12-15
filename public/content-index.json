@@ -398,6 +398,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-14-morning/",
       "headline": "Prognose, Bestand, Preis: Wie SAP mit Industry AI den Handel automatisieren will"
+    },
+    {
+      "number": 58,
+      "date": "2026-12-15",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-15-morning/",
+      "headline": "Cloud-ERP: SAPs Kerngeschäft wächst fast dreimal so schnell wie Oracles Anwendungen"
     }
   ],
   "recentStockPicks": [
@@ -1255,7 +1262,22 @@
       "slug": "2026-12-14-morning",
       "name": "Triveni Turbine Ltd (TRITURBINE (NSE, Mumbai))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-15-morning",
+      "name": "CTS Eventim AG & Co. KGaA (EVD (Xetra))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-15-morning",
+      "name": "OSI Systems, Inc. (OSIS (Nasdaq))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-15-morning",
+      "name": "Tsumura & Co. (4540 (Tokyo Stock Exchange, Prime))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-14T04:50:22.218Z"
+  "lastUpdated": "2026-12-15T05:01:21.604Z"
 }

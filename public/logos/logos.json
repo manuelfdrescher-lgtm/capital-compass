@@ -3301,5 +3301,60 @@
     "file": null,
     "name": "Triveni Turbine Ltd",
     "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "supermicro": {
+    "file": "supermicro.svg",
+    "name": "Super Micro",
+    "source": "https://commons.wikimedia.org/wiki/File:Home_Computer_Software_Inc._Super_Micro_Logo.svg",
+    "license": "Public domain",
+    "artist": "Home Computer Software Inc.",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "hanafinancial": {
+    "file": null,
+    "name": "Hana Financial",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "shinhan": {
+    "file": null,
+    "name": "Shinhan Financial",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "kbfinancial": {
+    "file": null,
+    "name": "KB Financial",
+    "note": "Kein Logo auf Wikimedia Commons gefunden; Website zeigt typografischen Marken-Chip."
+  },
+  "mercedesbenz": {
+    "file": "mercedesbenz.svg",
+    "name": "Mercedes-Benz",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Logo_2010.svg",
+    "license": "Public domain",
+    "artist": "Mercedes-Benz",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "heidelbergmaterials": {
+    "file": "heidelbergmaterials.svg",
+    "name": "Heidelberg Materials",
+    "source": "https://commons.wikimedia.org/wiki/File:HeidelbergCement_Logo.svg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "halliburton": {
+    "file": "halliburton.svg",
+    "name": "Halliburton",
+    "source": "https://commons.wikimedia.org/wiki/File:Halliburton_logo.svg",
+    "license": "Public domain",
+    "artist": "Halliburton",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
+  },
+  "lockheedmartin": {
+    "file": "lockheedmartin.svg",
+    "name": "Lockheed Martin",
+    "source": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_logo_(2011%E2%80%932022).svg",
+    "license": "Public domain",
+    "artist": "Lockheed Martin",
+    "note": "Logo von Wikimedia Commons; Markenrechte beim jeweiligen Unternehmen. Nutzung hier nur zur redaktionellen Kennzeichnung."
   }
 }
