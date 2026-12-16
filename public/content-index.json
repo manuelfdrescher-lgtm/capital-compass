@@ -405,6 +405,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-15-morning/",
       "headline": "Cloud-ERP: SAPs Kerngeschäft wächst fast dreimal so schnell wie Oracles Anwendungen"
+    },
+    {
+      "number": 59,
+      "date": "2026-12-16",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-16-morning/",
+      "headline": "RISE und GROW: Wie SAP den Umzug in die Cloud als Paket verkauft"
     }
   ],
   "recentStockPicks": [
@@ -1277,7 +1284,22 @@
       "slug": "2026-12-15-morning",
       "name": "Tsumura & Co. (4540 (Tokyo Stock Exchange, Prime))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-16-morning",
+      "name": "Technogym S.p.A. (TGYM (Borsa Italiana, Mailand))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-16-morning",
+      "name": "Exponent, Inc. (EXPO (Nasdaq))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-16-morning",
+      "name": "MakeMyTrip Limited (MMYT (Nasdaq))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-15T05:01:21.604Z"
+  "lastUpdated": "2026-12-16T04:54:26.722Z"
 }

@@ -182,3 +182,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-12-15-morning | CTS Eventim AG & Co. KGaA (EVD (Xetra)) | — _(rund 6,9 Milliarden €; CTS Eventim ist eine Fallstudie für zwei sehr verschiedene Geschäfte unter einem Dach)_
 - 2026-12-15-morning | OSI Systems, Inc. (OSIS (Nasdaq)) | — _(rund 3,0 Milliarden €; OSI Systems ist eine Fallstudie dafür, wie ein voller Auftragsbestand und schwache Margen gleichzeitig auftreten können)_
 - 2026-12-15-morning | Tsumura & Co. (4540 (Tokyo Stock Exchange, Prime)) | — _(rund 1,7 Milliarden €; Tsumura ist eine Fallstudie für ein Unternehmen, das seinen Heimatmarkt fast allein beherrscht, seine Preise aber nicht selbst festlegen dar)_
+- 2026-12-16-morning | Technogym S.p.A. (TGYM (Borsa Italiana, Mailand)) | — _(rund 3,0 Milliarden €; Technogym ist eine Fallstudie für einen Hersteller, dessen Umsatz wächst, während der frei verfügbare Mittelzufluss schrumpft)_
+- 2026-12-16-morning | Exponent, Inc. (EXPO (Nasdaq)) | — _(rund 4,2 Milliarden €; Exponent ist eine Fallstudie für ein Geschäft, das kaum Maschinen braucht und dafür umso stärker an der Auslastung seiner Fachleute hängt)_
+- 2026-12-16-morning | MakeMyTrip Limited (MMYT (Nasdaq)) | — _(rund 5,0 Milliarden €; MakeMyTrip ist eine Fallstudie dafür, wie ein Marktführer kräftig wachsen und in Dollar trotzdem mäßig aussehen kann)_
