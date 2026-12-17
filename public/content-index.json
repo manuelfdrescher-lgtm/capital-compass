@@ -412,6 +412,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-16-morning/",
       "headline": "RISE und GROW: Wie SAP den Umzug in die Cloud als Paket verkauft"
+    },
+    {
+      "number": 60,
+      "date": "2026-12-17",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-17-morning/",
+      "headline": "Wartungsende 2027: Warum Tausende SAP-Kunden am Altsystem ECC festhalten"
     }
   ],
   "recentStockPicks": [
@@ -1299,7 +1306,22 @@
       "slug": "2026-12-16-morning",
       "name": "MakeMyTrip Limited (MMYT (Nasdaq))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-17-morning",
+      "name": "Trigano S.A. (TRI (Euronext Paris))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-17-morning",
+      "name": "PriceSmart, Inc. (PSMT (Nasdaq))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-17-morning",
+      "name": "Union Tool Co. (6278 (Tokyo Stock Exchange, Prime))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-16T04:54:26.722Z"
+  "lastUpdated": "2026-12-17T04:52:02.739Z"
 }

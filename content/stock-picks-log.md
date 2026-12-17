@@ -185,3 +185,6 @@ Format: `JJJJ-MM-TT-slot | Name (Ticker) | Confidence`
 - 2026-12-16-morning | Technogym S.p.A. (TGYM (Borsa Italiana, Mailand)) | — _(rund 3,0 Milliarden €; Technogym ist eine Fallstudie für einen Hersteller, dessen Umsatz wächst, während der frei verfügbare Mittelzufluss schrumpft)_
 - 2026-12-16-morning | Exponent, Inc. (EXPO (Nasdaq)) | — _(rund 4,2 Milliarden €; Exponent ist eine Fallstudie für ein Geschäft, das kaum Maschinen braucht und dafür umso stärker an der Auslastung seiner Fachleute hängt)_
 - 2026-12-16-morning | MakeMyTrip Limited (MMYT (Nasdaq)) | — _(rund 5,0 Milliarden €; MakeMyTrip ist eine Fallstudie dafür, wie ein Marktführer kräftig wachsen und in Dollar trotzdem mäßig aussehen kann)_
+- 2026-12-17-morning | Trigano S.A. (TRI (Euronext Paris)) | — _(rund 2,4 Milliarden €; Trigano ist eine Fallstudie für einen Zykliker, dessen Gewinn wieder steigt, während die Börse an der Dauer der Erholung zweifelt)_
+- 2026-12-17-morning | PriceSmart, Inc. (PSMT (Nasdaq)) | — _(rund 4,8 Milliarden €; PriceSmart ist eine Fallstudie dafür, wie ein Händler mit dünner Marge über Beiträge verlässlich verdient)_
+- 2026-12-17-morning | Union Tool Co. (6278 (Tokyo Stock Exchange, Prime)) | — _(rund 1,1 Milliarden €; Union Tool ist eine Fallstudie für ein Verbrauchsmaterial, das vom Ausbau der KI-Rechenzentren profitiert und dessen Kurs erst steil stieg u)_
