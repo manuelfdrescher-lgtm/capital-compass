@@ -419,6 +419,13 @@
       "slot": "morning",
       "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-17-morning/",
       "headline": "Wartungsende 2027: Warum Tausende SAP-Kunden am Altsystem ECC festhalten"
+    },
+    {
+      "number": 61,
+      "date": "2026-12-18",
+      "slot": "morning",
+      "url": "https://manuelfdrescher-lgtm.github.io/capital-compass/ausgabe/2026-12-18-morning/",
+      "headline": "Vom Vertrag zur Wirkung: Wie SAP seine KI-Agenten in messbare Ergebnisse bringen will"
     }
   ],
   "recentStockPicks": [
@@ -1321,7 +1328,22 @@
       "slug": "2026-12-17-morning",
       "name": "Union Tool Co. (6278 (Tokyo Stock Exchange, Prime))",
       "confidence": "—"
+    },
+    {
+      "slug": "2026-12-18-morning",
+      "name": "ALK-Abelló A/S (ALK B (Nasdaq Kopenhagen))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-18-morning",
+      "name": "Freshpet, Inc. (FRPT (Nasdaq))",
+      "confidence": "—"
+    },
+    {
+      "slug": "2026-12-18-morning",
+      "name": "Kokusai Electric Corporation (6525 (Tokyo Stock Exchange, Prime))",
+      "confidence": "—"
     }
   ],
-  "lastUpdated": "2026-12-17T04:52:02.739Z"
+  "lastUpdated": "2026-12-18T04:57:29.215Z"
 }
